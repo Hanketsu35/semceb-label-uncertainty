@@ -1,0 +1,1241 @@
+[
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 6,
+  "ref": 6,
+  "sel_local": 0.6,
+  "sel_ref": 0.6,
+  "qerr": 1.0
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 2,
+  "ref": 3,
+  "sel_local": 0.2,
+  "sel_ref": 0.3,
+  "qerr": -1.5
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "local": 0,
+  "ref": 1,
+  "sel_local": 0.0,
+  "sel_ref": 0.1,
+  "qerr": 1.0
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 1,
+  "ref": 0,
+  "sel_local": 0.005780346820809248,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 0,
+  "ref": 4,
+  "sel_local": 0.0,
+  "sel_ref": 0.4,
+  "qerr": -4.0
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 7,
+  "ref": 10,
+  "sel_local": 0.7,
+  "sel_ref": 1.0,
+  "qerr": -1.4285714285714286
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 5,
+  "ref": 0,
+  "sel_local": 0.5,
+  "sel_ref": 0.0,
+  "qerr": 5.0
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 1,
+  "sel_local": 0.0,
+  "sel_ref": 0.1,
+  "qerr": 1.0
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "local": 8,
+  "ref": 10,
+  "sel_local": 0.8,
+  "sel_ref": 1.0,
+  "qerr": -1.25
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 8,
+  "ref": 9,
+  "sel_local": 0.8,
+  "sel_ref": 0.9,
+  "qerr": -1.125
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 4,
+  "ref": 4,
+  "sel_local": 0.4,
+  "sel_ref": 0.4,
+  "qerr": 1.0
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 7,
+  "ref": 4,
+  "sel_local": 0.04046242774566474,
+  "sel_ref": 0.023121387283236993,
+  "qerr": 1.75
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 6,
+  "ref": 2,
+  "sel_local": 0.03468208092485549,
+  "sel_ref": 0.011560693641618497,
+  "qerr": 3.0
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 2,
+  "ref": 1,
+  "sel_local": 0.011560693641618497,
+  "sel_ref": 0.005780346820809248,
+  "qerr": 2.0
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 16,
+  "ref": 31,
+  "sel_local": 0.09248554913294797,
+  "sel_ref": 0.1791907514450867,
+  "qerr": -1.9375
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 1,
+  "sel_local": 0.0,
+  "sel_ref": 0.005780346820809248,
+  "qerr": 1.0
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 3,
+  "ref": 4,
+  "sel_local": 0.017341040462427744,
+  "sel_ref": 0.023121387283236993,
+  "qerr": -1.3333333333333333
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 11,
+  "ref": 4,
+  "sel_local": 0.06358381502890173,
+  "sel_ref": 0.023121387283236993,
+  "qerr": 2.75
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 13,
+  "ref": 7,
+  "sel_local": 0.07514450867052024,
+  "sel_ref": 0.04046242774566474,
+  "qerr": 1.8571428571428572
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 61,
+  "ref": 47,
+  "sel_local": 0.35260115606936415,
+  "sel_ref": 0.27167630057803466,
+  "qerr": 1.297872340425532
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "local": 1,
+  "ref": 2,
+  "sel_local": 0.1,
+  "sel_ref": 0.2,
+  "qerr": -2.0
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 8,
+  "ref": 8,
+  "sel_local": 0.8,
+  "sel_ref": 0.8,
+  "qerr": 1.0
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 2,
+  "ref": 0,
+  "sel_local": 0.2,
+  "sel_ref": 0.0,
+  "qerr": 2.0
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "local": 4,
+  "ref": 9,
+  "sel_local": 0.4,
+  "sel_ref": 0.9,
+  "qerr": -2.25
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 2,
+  "ref": 1,
+  "sel_local": 0.2,
+  "sel_ref": 0.1,
+  "qerr": 2.0
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "local": 10,
+  "ref": 10,
+  "sel_local": 1.0,
+  "sel_ref": 1.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 1,
+  "ref": 0,
+  "sel_local": 0.1,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 8,
+  "ref": 9,
+  "sel_local": 0.8,
+  "sel_ref": 0.9,
+  "qerr": -1.125
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 3,
+  "sel_local": 0.0,
+  "sel_ref": 0.3,
+  "qerr": -3.0
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "local": 1,
+  "ref": 0,
+  "sel_local": 0.1,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 3,
+  "ref": 2,
+  "sel_local": 0.3,
+  "sel_ref": 0.2,
+  "qerr": 1.5
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "local": 3,
+  "ref": 1,
+  "sel_local": 0.017341040462427744,
+  "sel_ref": 0.007575757575757576,
+  "qerr": 3.0
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "local": 6,
+  "ref": 3,
+  "sel_local": 0.03468208092485549,
+  "sel_ref": 0.022727272727272728,
+  "qerr": 2.0
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 37,
+  "ref": 12,
+  "sel_local": 0.2138728323699422,
+  "sel_ref": 0.09090909090909091,
+  "qerr": 3.0833333333333335
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "local": 3,
+  "ref": 5,
+  "sel_local": 0.3,
+  "sel_ref": 0.5,
+  "qerr": -1.6666666666666667
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "local": 1,
+  "ref": 2,
+  "sel_local": 0.1,
+  "sel_ref": 0.2,
+  "qerr": -2.0
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "local": 0,
+  "ref": 1,
+  "sel_local": 0.0,
+  "sel_ref": 0.1,
+  "qerr": 1.0
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 62,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 12,
+  "ref": 12,
+  "sel_local": 0.12,
+  "sel_ref": 0.12,
+  "qerr": 1.0
+ },
+ {
+  "id": 63,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 31,
+  "ref": 52,
+  "sel_local": 0.31,
+  "sel_ref": 0.52,
+  "qerr": -1.6774193548387097
+ },
+ {
+  "id": 64,
+  "type": "Simple Join",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 60,
+  "ref": 71,
+  "sel_local": 0.6,
+  "sel_ref": 0.71,
+  "qerr": -1.1833333333333333
+ },
+ {
+  "id": 65,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 865,
+  "ref": 753,
+  "sel_local": 0.5,
+  "sel_ref": 0.5704545454545454,
+  "qerr": 1.1487383798140771
+ },
+ {
+  "id": 66,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 731,
+  "ref": 1175,
+  "sel_local": 0.42254335260115605,
+  "sel_ref": 0.6791907514450867,
+  "qerr": -1.6073871409028726
+ },
+ {
+  "id": 67,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "local": 89,
+  "ref": 88,
+  "sel_local": 0.89,
+  "sel_ref": 0.88,
+  "qerr": 1.0113636363636365
+ },
+ {
+  "id": 68,
+  "type": "Simple Join",
+  "cat": [
+   "temporal"
+  ],
+  "local": 20,
+  "ref": 11,
+  "sel_local": 0.2,
+  "sel_ref": 0.11,
+  "qerr": 1.8181818181818181
+ },
+ {
+  "id": 69,
+  "type": "Simple Join",
+  "cat": [
+   "temporal"
+  ],
+  "local": 7,
+  "ref": 53,
+  "sel_local": 0.07,
+  "sel_ref": 0.53,
+  "qerr": -7.571428571428571
+ },
+ {
+  "id": 70,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "local": 6,
+  "ref": 3,
+  "sel_local": 0.06,
+  "sel_ref": 0.03,
+  "qerr": 2.0
+ },
+ {
+  "id": 71,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "local": 121,
+  "ref": 88,
+  "sel_local": 0.06994219653179191,
+  "sel_ref": 0.05086705202312139,
+  "qerr": 1.375
+ },
+ {
+  "id": 72,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "local": 336,
+  "ref": 383,
+  "sel_local": 0.19421965317919074,
+  "sel_ref": 0.22138728323699422,
+  "qerr": -1.1398809523809523
+ },
+ {
+  "id": 73,
+  "type": "Simple Join",
+  "cat": [
+   "temporal"
+  ],
+  "local": 14,
+  "ref": 66,
+  "sel_local": 0.008092485549132947,
+  "sel_ref": 0.03815028901734104,
+  "qerr": -4.714285714285714
+ },
+ {
+  "id": 74,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "local": 840,
+  "ref": 523,
+  "sel_local": 0.48554913294797686,
+  "sel_ref": 0.3023121387283237,
+  "qerr": 1.6061185468451242
+ },
+ {
+  "id": 75,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "local": 60,
+  "ref": 51,
+  "sel_local": 0.6,
+  "sel_ref": 0.51,
+  "qerr": 1.1764705882352942
+ },
+ {
+  "id": 76,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 77,
+  "type": "Simple Join",
+  "cat": [
+   "temporal",
+   "equality"
+  ],
+  "local": 49,
+  "ref": 10,
+  "sel_local": 0.028323699421965318,
+  "sel_ref": 0.005780346820809248,
+  "qerr": 4.9
+ },
+ {
+  "id": 78,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "local": 93,
+  "ref": 62,
+  "sel_local": 0.05375722543352601,
+  "sel_ref": 0.035838150289017344,
+  "qerr": 1.5
+ },
+ {
+  "id": 79,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 10,
+  "ref": 10,
+  "sel_local": 0.1,
+  "sel_ref": 0.1,
+  "qerr": 1.0
+ },
+ {
+  "id": 80,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 11,
+  "ref": 10,
+  "sel_local": 0.11,
+  "sel_ref": 0.1,
+  "qerr": 1.1
+ },
+ {
+  "id": 81,
+  "type": "Simple Join",
+  "cat": [
+   "spatial"
+  ],
+  "local": 24,
+  "ref": 90,
+  "sel_local": 0.24,
+  "sel_ref": 0.9,
+  "qerr": -3.75
+ },
+ {
+  "id": 82,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "local": 7,
+  "ref": 5,
+  "sel_local": 0.07,
+  "sel_ref": 0.05,
+  "qerr": 1.4
+ },
+ {
+  "id": 83,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 29,
+  "ref": 25,
+  "sel_local": 0.29,
+  "sel_ref": 0.25,
+  "qerr": 1.16
+ },
+ {
+  "id": 84,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "local": 30,
+  "ref": 28,
+  "sel_local": 0.3,
+  "sel_ref": 0.28,
+  "qerr": 1.0714285714285714
+ },
+ {
+  "id": 85,
+  "type": "Complex Join",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 7,
+  "sel_local": 0.0,
+  "sel_ref": 0.07,
+  "qerr": -7.0
+ },
+ {
+  "id": 86,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 87,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 0,
+  "sel_local": 0.0,
+  "sel_ref": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 88,
+  "type": "Complex Join",
+  "cat": [
+   "ordinal"
+  ],
+  "local": 31,
+  "ref": 57,
+  "sel_local": 0.017919075144508672,
+  "sel_ref": 0.04318181818181818,
+  "qerr": -1.8387096774193548
+ },
+ {
+  "id": 89,
+  "type": "Complex Join",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 0,
+  "ref": 17,
+  "sel_local": 0.0,
+  "sel_ref": 0.17,
+  "qerr": -17.0
+ },
+ {
+  "id": 90,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 8,
+  "sel_local": 0.0,
+  "sel_ref": 0.08,
+  "qerr": -8.0
+ },
+ {
+  "id": 91,
+  "type": "Complex Join",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "local": 12495,
+  "ref": 4723,
+  "sel_local": 0.41748805506365066,
+  "sel_ref": 0.15780680944902936,
+  "qerr": 2.6455642600042344
+ },
+ {
+  "id": 92,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 758,
+  "ref": 219,
+  "sel_local": 0.43815028901734104,
+  "sel_ref": 0.12658959537572254,
+  "qerr": 3.461187214611872
+ },
+ {
+  "id": 93,
+  "type": "Complex Join",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "local": 0,
+  "ref": 1137,
+  "sel_local": 0.0,
+  "sel_ref": 0.03798990945237061,
+  "qerr": -1137.0
+ },
+ {
+  "id": 94,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 189,
+  "ref": 10,
+  "sel_local": 0.1092485549132948,
+  "sel_ref": 0.005780346820809248,
+  "qerr": 18.9
+ },
+ {
+  "id": 95,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 13,
+  "ref": 9,
+  "sel_local": 0.007514450867052023,
+  "sel_ref": 0.005202312138728324,
+  "qerr": 1.4444444444444444
+ },
+ {
+  "id": 96,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 0,
+  "ref": 2,
+  "sel_local": 0.0,
+  "sel_ref": 0.02,
+  "qerr": -2.0
+ },
+ {
+  "id": 97,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 396,
+  "ref": 1006,
+  "sel_local": 0.22890173410404624,
+  "sel_ref": 0.5815028901734104,
+  "qerr": -2.5404040404040407
+ },
+ {
+  "id": 98,
+  "type": "Complex Join",
+  "cat": [
+   "negation"
+  ],
+  "local": 183,
+  "ref": 166,
+  "sel_local": 0.10578034682080925,
+  "sel_ref": 0.09595375722543352,
+  "qerr": 1.1024096385542168
+ },
+ {
+  "id": 99,
+  "type": "Complex Join",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "local": 2,
+  "ref": 18,
+  "sel_local": 0.0011560693641618498,
+  "sel_ref": 0.010404624277456647,
+  "qerr": -9.0
+ },
+ {
+  "id": 100,
+  "type": "Complex Join",
+  "cat": [
+   "negation"
+  ],
+  "local": 1076,
+  "ref": 612,
+  "sel_local": 0.6219653179190752,
+  "sel_ref": 0.353757225433526,
+  "qerr": 1.7581699346405228
+ },
+ {
+  "id": 101,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "local": 221,
+  "ref": 140,
+  "sel_local": 0.12774566473988438,
+  "sel_ref": 0.08092485549132948,
+  "qerr": 1.5785714285714285
+ }
+]

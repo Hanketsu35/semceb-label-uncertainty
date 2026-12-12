@@ -1,0 +1,41 @@
+diff --git a/src/semceb/run.py b/src/semceb/run.py
+index e81dbe3..a5d7ad0 100644
+--- a/src/semceb/run.py
++++ b/src/semceb/run.py
+@@ -25,6 +25,28 @@ def configure_logging() -> None:
+         logging.getLogger(logger_name).setLevel(logging.WARNING)
+ 
+ 
++def configure_local_llm_runtime() -> None:
++    """Opt-in settings for runs against a local vLLM server (read after .env is loaded)."""
++    import os
++
++    # Surface LOTUS "Failed to parse" lines (INFO): LOTUS silently counts an
++    # unparseable answer as True, so these need to be counted.
++    if os.environ.get("SEMCEB_LOG_LOTUS_PARSE") == "1":
++        logging.getLogger("lotus").setLevel(logging.INFO)
++
++    # One httpx pool per worker thread. With a single shared pool, LOTUS's
++    # 256-thread batches occasionally get one connection handed to two requests,
++    # which shows up as "[Errno 9] Bad file descriptor" or a request that hangs.
++    if os.environ.get("SEMCEB_LITELLM_THREAD_LOCAL") == "1":
++        import semceb.llm_backends.litellm_threadlocal  # noqa: F401
++
++    retries = os.environ.get("SEMCEB_LITELLM_NUM_RETRIES")
++    if retries:
++        import litellm
++
++        litellm.num_retries = int(retries)
++
++
+ def run_benchmark(config: dict[str, Any], kwargs: dict[str, Any]) -> None:
+     """Run the benchmark."""
+     from semceb.benchmark.benchmark import BenchmarkRunner
+@@ -175,6 +197,7 @@ def main() -> None:
+     from dotenv import load_dotenv
+ 
+     load_dotenv()
++    configure_local_llm_runtime()
+ 
+     config = load_config("config.toml")
+ 

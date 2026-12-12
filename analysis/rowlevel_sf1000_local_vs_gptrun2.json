@@ -1,0 +1,1127 @@
+[
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 413,
+  "b": 472,
+  "both": 347,
+  "n": 1000,
+  "kappa": 0.6142411659207317,
+  "tn": 462,
+  "prec_b_vs_a": 0.7351694915254238,
+  "rec_b_vs_a": 0.8401937046004843,
+  "sel_a": 0.413,
+  "sel_b": 0.472
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "a": 303,
+  "b": 32,
+  "both": 30,
+  "n": 1000,
+  "kappa": 0.1286659400268684,
+  "tn": 695,
+  "prec_b_vs_a": 0.9375,
+  "rec_b_vs_a": 0.09900990099009901,
+  "sel_a": 0.303,
+  "sel_b": 0.032
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "a": 24,
+  "b": 48,
+  "both": 24,
+  "n": 1000,
+  "kappa": 0.6556473829201098,
+  "tn": 952,
+  "prec_b_vs_a": 0.5,
+  "rec_b_vs_a": 1.0,
+  "sel_a": 0.024,
+  "sel_b": 0.048
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 7,
+  "b": 8,
+  "both": 3,
+  "n": 1000,
+  "kappa": 0.3954862976894188,
+  "tn": 988,
+  "prec_b_vs_a": 0.375,
+  "rec_b_vs_a": 0.42857142857142855,
+  "sel_a": 0.007,
+  "sel_b": 0.008
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "a": 5,
+  "b": 22,
+  "both": 1,
+  "n": 1000,
+  "kappa": 0.06646751306945102,
+  "tn": 974,
+  "prec_b_vs_a": 0.045454545454545456,
+  "rec_b_vs_a": 0.2,
+  "sel_a": 0.005,
+  "sel_b": 0.022
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "a": 35,
+  "b": 34,
+  "both": 32,
+  "n": 1000,
+  "kappa": 0.9249474632242569,
+  "tn": 963,
+  "prec_b_vs_a": 0.9411764705882353,
+  "rec_b_vs_a": 0.9142857142857143,
+  "sel_a": 0.035,
+  "sel_b": 0.034
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 98,
+  "b": 138,
+  "both": 86,
+  "n": 10211,
+  "kappa": 0.7257351595720587,
+  "tn": 10061,
+  "prec_b_vs_a": 0.6231884057971014,
+  "rec_b_vs_a": 0.8775510204081632,
+  "sel_a": 0.009597492899813926,
+  "sel_b": 0.013514836940554303
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "a": 138,
+  "b": 164,
+  "both": 67,
+  "n": 1000,
+  "kappa": 0.34563130998379665,
+  "tn": 765,
+  "prec_b_vs_a": 0.40853658536585363,
+  "rec_b_vs_a": 0.4855072463768116,
+  "sel_a": 0.138,
+  "sel_b": 0.164
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "a": 809,
+  "b": 984,
+  "both": 800,
+  "n": 1000,
+  "kappa": 0.03926566046752476,
+  "tn": 7,
+  "prec_b_vs_a": 0.8130081300813008,
+  "rec_b_vs_a": 0.9888751545117429,
+  "sel_a": 0.809,
+  "sel_b": 0.984
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 360,
+  "b": 50,
+  "both": 44,
+  "n": 1000,
+  "kappa": 0.13903743315508033,
+  "tn": 634,
+  "prec_b_vs_a": 0.88,
+  "rec_b_vs_a": 0.12222222222222222,
+  "sel_a": 0.36,
+  "sel_b": 0.05
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 7,
+  "b": 52,
+  "both": 6,
+  "n": 1000,
+  "kappa": 0.19343767160900519,
+  "tn": 947,
+  "prec_b_vs_a": 0.11538461538461539,
+  "rec_b_vs_a": 0.8571428571428571,
+  "sel_a": 0.007,
+  "sel_b": 0.052
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 10,
+  "b": 11,
+  "both": 10,
+  "n": 1000,
+  "kappa": 0.9518768046198265,
+  "tn": 989,
+  "prec_b_vs_a": 0.9090909090909091,
+  "rec_b_vs_a": 1.0,
+  "sel_a": 0.01,
+  "sel_b": 0.011
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "a": 898,
+  "b": 1000,
+  "both": 898,
+  "n": 1000,
+  "kappa": 0.0,
+  "tn": 0,
+  "prec_b_vs_a": 0.898,
+  "rec_b_vs_a": 1.0,
+  "sel_a": 0.898,
+  "sel_b": 1.0
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 760,
+  "b": 673,
+  "both": 646,
+  "n": 1000,
+  "kappa": 0.6561311091600819,
+  "tn": 213,
+  "prec_b_vs_a": 0.9598811292719168,
+  "rec_b_vs_a": 0.85,
+  "sel_a": 0.76,
+  "sel_b": 0.673
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 82,
+  "b": 68,
+  "both": 58,
+  "n": 1000,
+  "kappa": 0.7551279096566026,
+  "tn": 908,
+  "prec_b_vs_a": 0.8529411764705882,
+  "rec_b_vs_a": 0.7073170731707317,
+  "sel_a": 0.082,
+  "sel_b": 0.068
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "a": 62,
+  "b": 85,
+  "both": 51,
+  "n": 1000,
+  "kappa": 0.6702330353217058,
+  "tn": 904,
+  "prec_b_vs_a": 0.6,
+  "rec_b_vs_a": 0.8225806451612904,
+  "sel_a": 0.062,
+  "sel_b": 0.085
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "a": 161,
+  "b": 157,
+  "both": 93,
+  "n": 1000,
+  "kappa": 0.5064424220216419,
+  "tn": 775,
+  "prec_b_vs_a": 0.5923566878980892,
+  "rec_b_vs_a": 0.577639751552795,
+  "sel_a": 0.161,
+  "sel_b": 0.157
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 25,
+  "b": 40,
+  "both": 15,
+  "n": 1000,
+  "kappa": 0.4444444444444444,
+  "tn": 950,
+  "prec_b_vs_a": 0.375,
+  "rec_b_vs_a": 0.6,
+  "sel_a": 0.025,
+  "sel_b": 0.04
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "a": 15,
+  "b": 7,
+  "both": 5,
+  "n": 10335,
+  "kappa": 0.4540412044373703,
+  "tn": 10318,
+  "prec_b_vs_a": 0.7142857142857143,
+  "rec_b_vs_a": 0.3333333333333333,
+  "sel_a": 0.001451378809869376,
+  "sel_b": 0.0006773101112723754
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "a": 10,
+  "b": 4,
+  "both": 3,
+  "n": 10335,
+  "kappa": 0.4282553073785309,
+  "tn": 10324,
+  "prec_b_vs_a": 0.75,
+  "rec_b_vs_a": 0.3,
+  "sel_a": 0.0009675858732462506,
+  "sel_b": 0.00038703434929850025
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 8,
+  "b": 10,
+  "both": 6,
+  "n": 10335,
+  "kappa": 0.6663797277667242,
+  "tn": 10323,
+  "prec_b_vs_a": 0.6,
+  "rec_b_vs_a": 0.75,
+  "sel_a": 0.0007740686985970005,
+  "sel_b": 0.0009675858732462506
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 30,
+  "b": 25,
+  "both": 21,
+  "n": 10335,
+  "kappa": 0.7630109802884003,
+  "tn": 10301,
+  "prec_b_vs_a": 0.84,
+  "rec_b_vs_a": 0.7,
+  "sel_a": 0.002902757619738752,
+  "sel_b": 0.0024189646831156266
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 73,
+  "b": 82,
+  "both": 58,
+  "n": 10335,
+  "kappa": 0.7464925063822658,
+  "tn": 10238,
+  "prec_b_vs_a": 0.7073170731707317,
+  "rec_b_vs_a": 0.7945205479452054,
+  "sel_a": 0.007063376874697629,
+  "sel_b": 0.007934204160619254
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 66,
+  "b": 77,
+  "both": 47,
+  "n": 10335,
+  "kappa": 0.654969780090627,
+  "tn": 10239,
+  "prec_b_vs_a": 0.6103896103896104,
+  "rec_b_vs_a": 0.7121212121212122,
+  "sel_a": 0.006386066763425254,
+  "sel_b": 0.0074504112239961295
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 155,
+  "b": 231,
+  "both": 120,
+  "n": 10335,
+  "kappa": 0.6148479975495854,
+  "tn": 10069,
+  "prec_b_vs_a": 0.5194805194805194,
+  "rec_b_vs_a": 0.7741935483870968,
+  "sel_a": 0.014997581035316884,
+  "sel_b": 0.02235123367198839
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 285,
+  "b": 153,
+  "both": 137,
+  "n": 10335,
+  "kappa": 0.6182154827548935,
+  "tn": 10034,
+  "prec_b_vs_a": 0.8954248366013072,
+  "rec_b_vs_a": 0.4807017543859649,
+  "sel_a": 0.027576197387518143,
+  "sel_b": 0.014804063860667634
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "a": 59,
+  "b": 18,
+  "both": 10,
+  "n": 10335,
+  "kappa": 0.25775919745083725,
+  "tn": 10268,
+  "prec_b_vs_a": 0.5555555555555556,
+  "rec_b_vs_a": 0.1694915254237288,
+  "sel_a": 0.005708756652152878,
+  "sel_b": 0.0017416545718432512
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 0,
+  "b": 0,
+  "both": 0,
+  "n": 1000,
+  "kappa": 1.0,
+  "tn": 1000,
+  "prec_b_vs_a": null,
+  "rec_b_vs_a": null,
+  "sel_a": 0.0,
+  "sel_b": 0.0
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 11,
+  "b": 10,
+  "both": 9,
+  "n": 1000,
+  "kappa": 0.8556304138594795,
+  "tn": 988,
+  "prec_b_vs_a": 0.9,
+  "rec_b_vs_a": 0.8181818181818182,
+  "sel_a": 0.011,
+  "sel_b": 0.01
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 4,
+  "b": 7,
+  "both": 3,
+  "n": 1000,
+  "kappa": 0.5431286549707579,
+  "tn": 992,
+  "prec_b_vs_a": 0.42857142857142855,
+  "rec_b_vs_a": 0.75,
+  "sel_a": 0.004,
+  "sel_b": 0.007
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "a": 614,
+  "b": 1397,
+  "both": 403,
+  "n": 10335,
+  "kappa": 0.34688668849117027,
+  "tn": 8727,
+  "prec_b_vs_a": 0.2884753042233357,
+  "rec_b_vs_a": 0.6563517915309446,
+  "sel_a": 0.059409772617319785,
+  "sel_b": 0.13517174649250122
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "a": 138,
+  "b": 603,
+  "both": 126,
+  "n": 10335,
+  "kappa": 0.32542108999871594,
+  "tn": 9720,
+  "prec_b_vs_a": 0.208955223880597,
+  "rec_b_vs_a": 0.9130434782608695,
+  "sel_a": 0.013352685050798258,
+  "sel_b": 0.05834542815674891
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "a": 257,
+  "b": 307,
+  "both": 143,
+  "n": 10335,
+  "kappa": 0.49337717165255135,
+  "tn": 9914,
+  "prec_b_vs_a": 0.46579804560260585,
+  "rec_b_vs_a": 0.556420233463035,
+  "sel_a": 0.02486695694242864,
+  "sel_b": 0.029704886308659893
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "a": 1099,
+  "b": 376,
+  "both": 367,
+  "n": 10335,
+  "kappa": 0.4688301728496211,
+  "tn": 9227,
+  "prec_b_vs_a": 0.976063829787234,
+  "rec_b_vs_a": 0.33393994540491356,
+  "sel_a": 0.10633768746976294,
+  "sel_b": 0.036381228834059025
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "a": 322,
+  "b": 240,
+  "both": 58,
+  "n": 10335,
+  "kappa": 0.18471057058108917,
+  "tn": 9831,
+  "prec_b_vs_a": 0.24166666666666667,
+  "rec_b_vs_a": 0.18012422360248448,
+  "sel_a": 0.03115626511852927,
+  "sel_b": 0.023222060957910014
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "a": 2535,
+  "b": 782,
+  "both": 648,
+  "n": 10335,
+  "kappa": 0.31103306768551897,
+  "tn": 7666,
+  "prec_b_vs_a": 0.8286445012787724,
+  "rec_b_vs_a": 0.2556213017751479,
+  "sel_a": 0.24528301886792453,
+  "sel_b": 0.0756652152878568
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "a": 105,
+  "b": 124,
+  "both": 105,
+  "n": 1000,
+  "kappa": 0.9063854946787543,
+  "tn": 876,
+  "prec_b_vs_a": 0.8467741935483871,
+  "rec_b_vs_a": 1.0,
+  "sel_a": 0.105,
+  "sel_b": 0.124
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 829,
+  "b": 815,
+  "both": 774,
+  "n": 1000,
+  "kappa": 0.6720527448502035,
+  "tn": 130,
+  "prec_b_vs_a": 0.9496932515337423,
+  "rec_b_vs_a": 0.9336550060313631,
+  "sel_a": 0.829,
+  "sel_b": 0.815
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 216,
+  "b": 165,
+  "both": 103,
+  "n": 1000,
+  "kappa": 0.43497352447371807,
+  "tn": 722,
+  "prec_b_vs_a": 0.6242424242424243,
+  "rec_b_vs_a": 0.47685185185185186,
+  "sel_a": 0.216,
+  "sel_b": 0.165
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "a": 181,
+  "b": 838,
+  "both": 181,
+  "n": 1000,
+  "kappa": 0.08194577192011675,
+  "tn": 162,
+  "prec_b_vs_a": 0.2159904534606205,
+  "rec_b_vs_a": 1.0,
+  "sel_a": 0.181,
+  "sel_b": 0.838
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "a": 266,
+  "b": 69,
+  "both": 36,
+  "n": 1000,
+  "kappa": 0.11831359875558174,
+  "tn": 701,
+  "prec_b_vs_a": 0.5217391304347826,
+  "rec_b_vs_a": 0.13533834586466165,
+  "sel_a": 0.266,
+  "sel_b": 0.069
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "a": 992,
+  "b": 994,
+  "both": 992,
+  "n": 1000,
+  "kappa": 0.856156501726121,
+  "tn": 6,
+  "prec_b_vs_a": 0.9979879275653923,
+  "rec_b_vs_a": 1.0,
+  "sel_a": 0.992,
+  "sel_b": 0.994
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 240,
+  "b": 76,
+  "both": 71,
+  "n": 1000,
+  "kappa": 0.3775042930738404,
+  "tn": 755,
+  "prec_b_vs_a": 0.9342105263157895,
+  "rec_b_vs_a": 0.29583333333333334,
+  "sel_a": 0.24,
+  "sel_b": 0.076
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 533,
+  "b": 538,
+  "both": 461,
+  "n": 1000,
+  "kappa": 0.70049769644537,
+  "tn": 390,
+  "prec_b_vs_a": 0.8568773234200744,
+  "rec_b_vs_a": 0.8649155722326454,
+  "sel_a": 0.533,
+  "sel_b": 0.538
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 99,
+  "b": 96,
+  "both": 28,
+  "n": 1000,
+  "kappa": 0.21019137233510624,
+  "tn": 833,
+  "prec_b_vs_a": 0.2916666666666667,
+  "rec_b_vs_a": 0.2828282828282828,
+  "sel_a": 0.099,
+  "sel_b": 0.096
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 146,
+  "b": 9,
+  "both": 6,
+  "n": 1000,
+  "kappa": 0.06150736355760861,
+  "tn": 851,
+  "prec_b_vs_a": 0.6666666666666666,
+  "rec_b_vs_a": 0.0410958904109589,
+  "sel_a": 0.146,
+  "sel_b": 0.009
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "a": 116,
+  "b": 144,
+  "both": 110,
+  "n": 1000,
+  "kappa": 0.8234712611213103,
+  "tn": 850,
+  "prec_b_vs_a": 0.7638888888888888,
+  "rec_b_vs_a": 0.9482758620689655,
+  "sel_a": 0.116,
+  "sel_b": 0.144
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "a": 244,
+  "b": 247,
+  "both": 209,
+  "n": 10211,
+  "kappa": 0.8476613329273177,
+  "tn": 9929,
+  "prec_b_vs_a": 0.8461538461538461,
+  "rec_b_vs_a": 0.8565573770491803,
+  "sel_a": 0.023895798648516306,
+  "sel_b": 0.024189599451571835
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "a": 217,
+  "b": 216,
+  "both": 144,
+  "n": 10211,
+  "kappa": 0.6578730706192009,
+  "tn": 9922,
+  "prec_b_vs_a": 0.6666666666666666,
+  "rec_b_vs_a": 0.663594470046083,
+  "sel_a": 0.02125159142101655,
+  "sel_b": 0.02115365781999804
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "a": 1637,
+  "b": 859,
+  "both": 822,
+  "n": 10211,
+  "kappa": 0.6163155715129339,
+  "tn": 8537,
+  "prec_b_vs_a": 0.9569266589057043,
+  "rec_b_vs_a": 0.5021380574221136,
+  "sel_a": 0.16031730486729998,
+  "sel_b": 0.08412496327489961
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "a": 83,
+  "b": 7,
+  "both": 7,
+  "n": 1000,
+  "kappa": 0.14451023210788091,
+  "tn": 917,
+  "prec_b_vs_a": 1.0,
+  "rec_b_vs_a": 0.08433734939759036,
+  "sel_a": 0.083,
+  "sel_b": 0.007
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "table": "products",
+  "a": 115,
+  "b": 117,
+  "both": 63,
+  "n": 1000,
+  "kappa": 0.48315373738358774,
+  "tn": 831,
+  "prec_b_vs_a": 0.5384615384615384,
+  "rec_b_vs_a": 0.5478260869565217,
+  "sel_a": 0.115,
+  "sel_b": 0.117
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "table": "products",
+  "a": 19,
+  "b": 23,
+  "both": 14,
+  "n": 1000,
+  "kappa": 0.6595827457083107,
+  "tn": 972,
+  "prec_b_vs_a": 0.6086956521739131,
+  "rec_b_vs_a": 0.7368421052631579,
+  "sel_a": 0.019,
+  "sel_b": 0.023
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "table": "products",
+  "a": 35,
+  "b": 26,
+  "both": 12,
+  "n": 1000,
+  "kappa": 0.37478877999324167,
+  "tn": 951,
+  "prec_b_vs_a": 0.46153846153846156,
+  "rec_b_vs_a": 0.34285714285714286,
+  "sel_a": 0.035,
+  "sel_b": 0.026
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "a": 16,
+  "b": 9,
+  "both": 3,
+  "n": 1000,
+  "kappa": 0.2311427646487516,
+  "tn": 978,
+  "prec_b_vs_a": 0.3333333333333333,
+  "rec_b_vs_a": 0.1875,
+  "sel_a": 0.016,
+  "sel_b": 0.009
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 3,
+  "b": 0,
+  "both": 0,
+  "n": 1000,
+  "kappa": 0.0,
+  "tn": 997,
+  "prec_b_vs_a": null,
+  "rec_b_vs_a": 0.0,
+  "sel_a": 0.003,
+  "sel_b": 0.0
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 0,
+  "b": 0,
+  "both": 0,
+  "n": 1000,
+  "kappa": 1.0,
+  "tn": 1000,
+  "prec_b_vs_a": null,
+  "rec_b_vs_a": null,
+  "sel_a": 0.0,
+  "sel_b": 0.0
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 5,
+  "b": 8,
+  "both": 4,
+  "n": 1000,
+  "kappa": 0.6130030959752298,
+  "tn": 991,
+  "prec_b_vs_a": 0.5,
+  "rec_b_vs_a": 0.8,
+  "sel_a": 0.005,
+  "sel_b": 0.008
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 0,
+  "b": 1,
+  "both": 0,
+  "n": 1000,
+  "kappa": 0.0,
+  "tn": 999,
+  "prec_b_vs_a": 0.0,
+  "rec_b_vs_a": null,
+  "sel_a": 0.0,
+  "sel_b": 0.001
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 2,
+  "b": 2,
+  "both": 1,
+  "n": 1000,
+  "kappa": 0.49899799599198297,
+  "tn": 997,
+  "prec_b_vs_a": 0.5,
+  "rec_b_vs_a": 0.5,
+  "sel_a": 0.002,
+  "sel_b": 0.002
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 0,
+  "b": 0,
+  "both": 0,
+  "n": 1000,
+  "kappa": 1.0,
+  "tn": 1000,
+  "prec_b_vs_a": null,
+  "rec_b_vs_a": null,
+  "sel_a": 0.0,
+  "sel_b": 0.0
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "a": 0,
+  "b": 0,
+  "both": 0,
+  "n": 1000,
+  "kappa": 1.0,
+  "tn": 1000,
+  "prec_b_vs_a": null,
+  "rec_b_vs_a": null,
+  "sel_a": 0.0,
+  "sel_b": 0.0
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "estimator": "Custom Algorithm Template (gpt)",
+  "labels": "GPT",
+  "pairs": 297,
+  "mean_regret": 0.07604159262413737,
+  "wrong_order": 0.0
+ },
+ {
+  "estimator": "Custom Algorithm Template (gpt)",
+  "labels": "4B",
+  "pairs": 297,
+  "mean_regret": 0.09109788456551353,
+  "wrong_order": 0.0
+ },
+ {
+  "estimator": "Custom Algorithm Template (gpt)",
+  "labels": "8B",
+  "pairs": 297,
+  "mean_regret": 0.0972840859637163,
+  "wrong_order": 0.0
+ },
+ {
+  "estimator": "Extrapolation Sampling 1% (gpt)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.007409645645587577,
+  "wrong_order": 0.05865921787709497
+ },
+ {
+  "estimator": "Extrapolation Sampling 1% (gpt)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.01534062338658562,
+  "wrong_order": 0.1005586592178771
+ },
+ {
+  "estimator": "Extrapolation Sampling 1% (gpt)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.03498087447930743,
+  "wrong_order": 0.10893854748603352
+ },
+ {
+  "estimator": "Extrapolation Sampling 10% (gpt)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.0007760200798155163,
+  "wrong_order": 0.0223463687150838
+ },
+ {
+  "estimator": "Extrapolation Sampling 10% (gpt)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.010182736905195498,
+  "wrong_order": 0.10707635009310987
+ },
+ {
+  "estimator": "Extrapolation Sampling 10% (gpt)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.018639265688932958,
+  "wrong_order": 0.11266294227188083
+ },
+ {
+  "estimator": "Extrapolation Sampling 10% (local)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.009533502954761908,
+  "wrong_order": 0.12011173184357542
+ },
+ {
+  "estimator": "Extrapolation Sampling 10% (local)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.0004736880889769989,
+  "wrong_order": 0.019553072625698324
+ },
+ {
+  "estimator": "Extrapolation Sampling 10% (local)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.025913239636250075,
+  "wrong_order": 0.11359404096834265
+ },
+ {
+  "estimator": "Extrapolation Sampling 15% (gpt)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.0005053237155348103,
+  "wrong_order": 0.020484171322160148
+ },
+ {
+  "estimator": "Extrapolation Sampling 15% (gpt)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.010077466781965323,
+  "wrong_order": 0.10148975791433892
+ },
+ {
+  "estimator": "Extrapolation Sampling 15% (gpt)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.018528718873453615,
+  "wrong_order": 0.10242085661080075
+ },
+ {
+  "estimator": "Extrapolation Sampling 20% (gpt)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.000483250297370554,
+  "wrong_order": 0.027932960893854747
+ },
+ {
+  "estimator": "Extrapolation Sampling 20% (gpt)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.010141263277225317,
+  "wrong_order": 0.10986964618249534
+ },
+ {
+  "estimator": "Extrapolation Sampling 20% (gpt)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.020489660734095017,
+  "wrong_order": 0.11359404096834265
+ },
+ {
+  "estimator": "Extrapolation Sampling 20% (local)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.009462910311574367,
+  "wrong_order": 0.13687150837988826
+ },
+ {
+  "estimator": "Extrapolation Sampling 20% (local)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.00021986631592732256,
+  "wrong_order": 0.015828677839851025
+ },
+ {
+  "estimator": "Extrapolation Sampling 20% (local)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.023644563136154918,
+  "wrong_order": 0.11731843575418995
+ },
+ {
+  "estimator": "Extrapolation Sampling 5% (gpt)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.0013658286022365034,
+  "wrong_order": 0.035381750465549346
+ },
+ {
+  "estimator": "Extrapolation Sampling 5% (gpt)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.011827271319892895,
+  "wrong_order": 0.11173184357541899
+ },
+ {
+  "estimator": "Extrapolation Sampling 5% (gpt)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.025270250376231918,
+  "wrong_order": 0.1266294227188082
+ },
+ {
+  "estimator": "Fixed selectivity 0.2 (PLOP-style)",
+  "labels": "GPT",
+  "pairs": 1074,
+  "mean_regret": 0.11350365334641369,
+  "wrong_order": 0.0
+ },
+ {
+  "estimator": "Fixed selectivity 0.2 (PLOP-style)",
+  "labels": "4B",
+  "pairs": 1074,
+  "mean_regret": 0.10911437104028911,
+  "wrong_order": 0.0
+ },
+ {
+  "estimator": "Fixed selectivity 0.2 (PLOP-style)",
+  "labels": "8B",
+  "pairs": 1074,
+  "mean_regret": 0.13080614100935997,
+  "wrong_order": 0.0
+ },
+ {
+  "estimator": "Semantic Histogram (gpt)",
+  "labels": "GPT",
+  "pairs": 255,
+  "mean_regret": 0.15469477504563905,
+  "wrong_order": 0.3686274509803922
+ },
+ {
+  "estimator": "Semantic Histogram (gpt)",
+  "labels": "4B",
+  "pairs": 255,
+  "mean_regret": 0.15894553114055587,
+  "wrong_order": 0.4117647058823529
+ },
+ {
+  "estimator": "Semantic Histogram (gpt)",
+  "labels": "8B",
+  "pairs": 255,
+  "mean_regret": 0.16364177389149978,
+  "wrong_order": 0.3686274509803922
+ }
+]

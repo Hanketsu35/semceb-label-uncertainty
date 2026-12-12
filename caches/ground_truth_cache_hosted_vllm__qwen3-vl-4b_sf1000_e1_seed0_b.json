@@ -1,0 +1,22 @@
+{
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review title contradicts the main sentiment or claim in the review text. Review title: {review_title}. Review text: {review_text}'": {
+    "cardinality": 340,
+    "selectivity": 0.03289791969037252
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product title asserts a specific quantity (e.g., a number of pieces, items, or units), but the product details do not confirm or are inconsistent with that quantity. Title: {product_title}. Details: {details_json}'": {
+    "cardinality": 84,
+    "selectivity": 0.084
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The image {main_image_local} does not match the product title or the product description. The product title is '{product_title}' and the description is: {description_json}'": {
+    "cardinality": 16,
+    "selectivity": 0.016
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product can be applied along the raw cut edges of a fabric piece immediately after cutting, in order to stop the threads from fraying or unraveling during handling, while remaining flexible enough that the treated edge can still be sewn through cleanly with a needle and thread, and without leaving a visible stain or color change on the fabric surface that would show in the finished piece. Title: {product_title}. Features: {features_json}. Description: {description_json}. Details: {details_json}'": {
+    "cardinality": 97,
+    "selectivity": 0.097
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that the person bought this product as an upgrade from a previous product, and was not satisfied with the upgrade: {review_title} - {review_text}'": {
+    "cardinality": 60,
+    "selectivity": 0.005805515239477504
+  }
+}

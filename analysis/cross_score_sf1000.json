@@ -1,0 +1,8057 @@
+[
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 462.0,
+  "q_vs_local": 413.0,
+  "own_gt": 462,
+  "calls": -1
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 34.0,
+  "q_vs_local": 303.0,
+  "own_gt": 34,
+  "calls": -1
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 63.0,
+  "q_vs_local": 24.0,
+  "own_gt": 63,
+  "calls": -1
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 10.0,
+  "q_vs_local": 7.0,
+  "own_gt": 10,
+  "calls": -1
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 36.0,
+  "q_vs_local": 35.0,
+  "own_gt": 36,
+  "calls": -1
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 131.0,
+  "q_vs_local": 100.0,
+  "own_gt": 131,
+  "calls": -1
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 43.0,
+  "q_vs_local": 360.0,
+  "own_gt": 43,
+  "calls": -1
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 58.0,
+  "q_vs_local": 7.0,
+  "own_gt": 58,
+  "calls": -1
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 11.0,
+  "q_vs_local": 10.0,
+  "own_gt": 11,
+  "calls": -1
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 665.0,
+  "q_vs_local": 760.0,
+  "own_gt": 665,
+  "calls": -1
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 15.0,
+  "own_gt": 7,
+  "calls": -1
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 9.0,
+  "q_vs_local": 8.0,
+  "own_gt": 9,
+  "calls": -1
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 26.0,
+  "q_vs_local": 30.0,
+  "own_gt": 26,
+  "calls": -1
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 84.0,
+  "q_vs_local": 74.0,
+  "own_gt": 84,
+  "calls": -1
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 78.0,
+  "q_vs_local": 68.0,
+  "own_gt": 78,
+  "calls": -1
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 224.0,
+  "q_vs_local": 156.0,
+  "own_gt": 224,
+  "calls": -1
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": -1
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 10.0,
+  "q_vs_local": 11.0,
+  "own_gt": 10,
+  "calls": -1
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 1466.0,
+  "q_vs_local": 621.0,
+  "own_gt": 1466,
+  "calls": -1
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 587.0,
+  "q_vs_local": 139.0,
+  "own_gt": 587,
+  "calls": -1
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 378.0,
+  "q_vs_local": 1108.0,
+  "own_gt": 378,
+  "calls": -1
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 131.0,
+  "q_vs_local": 105.0,
+  "own_gt": 131,
+  "calls": -1
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 811.0,
+  "q_vs_local": 829.0,
+  "own_gt": 811,
+  "calls": -1
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 76.0,
+  "q_vs_local": 240.0,
+  "own_gt": 76,
+  "calls": -1
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 146.0,
+  "own_gt": 7,
+  "calls": -1
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 149.0,
+  "q_vs_local": 116.0,
+  "own_gt": 149,
+  "calls": -1
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 284.0,
+  "q_vs_local": 244.0,
+  "own_gt": 284,
+  "calls": -1
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 848.0,
+  "q_vs_local": 1650.0,
+  "own_gt": 848,
+  "calls": -1
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 122.0,
+  "q_vs_local": 115.0,
+  "own_gt": 122,
+  "calls": -1
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 29.0,
+  "q_vs_local": 35.0,
+  "own_gt": 29,
+  "calls": -1
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 6.0,
+  "q_vs_local": 16.0,
+  "own_gt": 6,
+  "calls": -1
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": -1
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": -1
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Custom Algorithm Template",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": -1
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 500,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.0822510822510822,
+  "q_vs_local": 1.2106537530266344,
+  "own_gt": 462,
+  "calls": 10
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 2.9411764705882355,
+  "q_vs_local": 3.03,
+  "own_gt": 34,
+  "calls": 10
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 1.5873015873015872,
+  "q_vs_local": 4.166666666666667,
+  "own_gt": 63,
+  "calls": 10
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 10.0,
+  "q_vs_local": 7.0,
+  "own_gt": 10,
+  "calls": 10
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 28.0,
+  "q_vs_local": 5.0,
+  "own_gt": 28,
+  "calls": 10
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 36.0,
+  "q_vs_local": 35.0,
+  "own_gt": 36,
+  "calls": 10
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 201,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.534351145038168,
+  "q_vs_local": 2.01,
+  "own_gt": 131,
+  "calls": 103
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.95,
+  "q_vs_local": 1.38,
+  "own_gt": 195,
+  "calls": 10
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1000,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.0256410256410255,
+  "q_vs_local": 1.2360939431396787,
+  "own_gt": 975,
+  "calls": 10
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 2.3255813953488373,
+  "q_vs_local": 3.6,
+  "own_gt": 43,
+  "calls": 10
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 58.0,
+  "q_vs_local": 7.0,
+  "own_gt": 58,
+  "calls": 10
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 11.0,
+  "q_vs_local": 10.0,
+  "own_gt": 11,
+  "calls": 10
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1000,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1135857461024499,
+  "own_gt": 1000,
+  "calls": 10
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 900,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.3533834586466165,
+  "q_vs_local": 1.1842105263157894,
+  "own_gt": 665,
+  "calls": 10
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 200,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 2.985074626865672,
+  "q_vs_local": 2.4390243902439024,
+  "own_gt": 67,
+  "calls": 10
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 200,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 2.5641025641025643,
+  "q_vs_local": 3.225806451612903,
+  "own_gt": 78,
+  "calls": 10
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 136.0,
+  "q_vs_local": 161.0,
+  "own_gt": 136,
+  "calls": 10
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 35.0,
+  "q_vs_local": 25.0,
+  "own_gt": 35,
+  "calls": 10
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 15.0,
+  "own_gt": 7,
+  "calls": 103
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 10.0,
+  "own_gt": 3,
+  "calls": 103
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 9.0,
+  "q_vs_local": 8.0,
+  "own_gt": 9,
+  "calls": 103
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 26.0,
+  "q_vs_local": 30.0,
+  "own_gt": 26,
+  "calls": 103
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 84.0,
+  "q_vs_local": 74.0,
+  "own_gt": 84,
+  "calls": 103
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 78.0,
+  "q_vs_local": 68.0,
+  "own_gt": 78,
+  "calls": 103
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 301,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.34375,
+  "q_vs_local": 1.9294871794871795,
+  "own_gt": 224,
+  "calls": 103
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 1.43,
+  "q_vs_local": 2.87,
+  "own_gt": 143,
+  "calls": 103
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 21.0,
+  "q_vs_local": 59.0,
+  "own_gt": 21,
+  "calls": 103
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 10
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 10.0,
+  "q_vs_local": 11.0,
+  "own_gt": 10,
+  "calls": 10
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 14.285714285714286,
+  "q_vs_local": 25.0,
+  "own_gt": 7,
+  "calls": 10
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1605,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 1.0948158253751705,
+  "q_vs_local": 2.5845410628019323,
+  "own_gt": 1466,
+  "calls": 103
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 401,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 1.4638403990024937,
+  "q_vs_local": 2.884892086330935,
+  "own_gt": 587,
+  "calls": 103
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 301,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.043189368770764,
+  "q_vs_local": 1.162162162162162,
+  "own_gt": 314,
+  "calls": 103
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 502,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 1.3280423280423281,
+  "q_vs_local": 2.2071713147410357,
+  "own_gt": 378,
+  "calls": 103
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 3.67,
+  "q_vs_local": 3.24,
+  "own_gt": 367,
+  "calls": 103
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 903,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 1.0573770491803278,
+  "q_vs_local": 2.8217054263565893,
+  "own_gt": 854,
+  "calls": 103
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 200,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.5267175572519085,
+  "q_vs_local": 1.9047619047619047,
+  "own_gt": 131,
+  "calls": 10
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 700,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.1585714285714286,
+  "q_vs_local": 1.1842857142857144,
+  "own_gt": 811,
+  "calls": 10
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.81,
+  "q_vs_local": 2.16,
+  "own_gt": 181,
+  "calls": 10
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 800,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 1.03875,
+  "q_vs_local": 4.419889502762431,
+  "own_gt": 831,
+  "calls": 10
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 2.66,
+  "own_gt": 70,
+  "calls": 10
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1000,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.0070493454179255,
+  "q_vs_local": 1.0080645161290323,
+  "own_gt": 993,
+  "calls": 10
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 1.3157894736842106,
+  "q_vs_local": 2.4,
+  "own_gt": 76,
+  "calls": 10
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 800,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.4311270125223614,
+  "q_vs_local": 1.5009380863039399,
+  "own_gt": 559,
+  "calls": 10
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 300,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 2.3622047244094486,
+  "q_vs_local": 3.0303030303030303,
+  "own_gt": 127,
+  "calls": 10
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 146.0,
+  "own_gt": 7,
+  "calls": 10
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 300,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 2.0134228187919465,
+  "q_vs_local": 2.586206896551724,
+  "own_gt": 149,
+  "calls": 10
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 201,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.4129353233830846,
+  "q_vs_local": 1.2139303482587065,
+  "own_gt": 284,
+  "calls": 103
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 301,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.4471153846153846,
+  "q_vs_local": 1.3681818181818182,
+  "own_gt": 208,
+  "calls": 103
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 702,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.207977207977208,
+  "q_vs_local": 2.3504273504273505,
+  "own_gt": 848,
+  "calls": 103
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 8.0,
+  "q_vs_local": 83.0,
+  "own_gt": 8,
+  "calls": 10
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 122.0,
+  "q_vs_local": 115.0,
+  "own_gt": 122,
+  "calls": 10
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 100,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 4.761904761904762,
+  "q_vs_local": 5.2631578947368425,
+  "own_gt": 21,
+  "calls": 10
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 29.0,
+  "q_vs_local": 35.0,
+  "own_gt": 29,
+  "calls": 10
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 6.0,
+  "q_vs_local": 16.0,
+  "own_gt": 6,
+  "calls": 10
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 3.0,
+  "own_gt": 0,
+  "calls": 10
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 10
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 5.0,
+  "own_gt": 7,
+  "calls": 10
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 1,
+  "calls": 10
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 3,
+  "calls": 10
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 10
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 1%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 10
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 580,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.2554112554112553,
+  "q_vs_local": 1.4043583535108959,
+  "own_gt": 462,
+  "calls": 50
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 40,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 1.1764705882352942,
+  "q_vs_local": 7.575,
+  "own_gt": 34,
+  "calls": 50
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 60,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 1.05,
+  "q_vs_local": 2.5,
+  "own_gt": 63,
+  "calls": 50
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 2.0,
+  "q_vs_local": 2.857142857142857,
+  "own_gt": 10,
+  "calls": 50
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 40,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 8.0,
+  "own_gt": 28,
+  "calls": 50
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 40,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 1.1111111111111112,
+  "q_vs_local": 1.1428571428571428,
+  "own_gt": 36,
+  "calls": 50
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 100,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.31,
+  "q_vs_local": 1.0,
+  "own_gt": 131,
+  "calls": 517
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 160,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.21875,
+  "q_vs_local": 1.1594202898550725,
+  "own_gt": 195,
+  "calls": 50
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 960,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.015625,
+  "q_vs_local": 1.1866501854140914,
+  "own_gt": 975,
+  "calls": 50
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 100,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 2.3255813953488373,
+  "q_vs_local": 3.6,
+  "own_gt": 43,
+  "calls": 50
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 2.9,
+  "q_vs_local": 2.857142857142857,
+  "own_gt": 58,
+  "calls": 50
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 1.8181818181818181,
+  "q_vs_local": 2.0,
+  "own_gt": 11,
+  "calls": 50
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1000,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1135857461024499,
+  "own_gt": 1000,
+  "calls": 50
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 660,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.0075757575757576,
+  "q_vs_local": 1.1515151515151516,
+  "own_gt": 665,
+  "calls": 50
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 140,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 2.08955223880597,
+  "q_vs_local": 1.7073170731707317,
+  "own_gt": 67,
+  "calls": 50
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 100,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 1.2820512820512822,
+  "q_vs_local": 1.6129032258064515,
+  "own_gt": 78,
+  "calls": 50
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 120,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 1.1333333333333333,
+  "q_vs_local": 1.3416666666666666,
+  "own_gt": 136,
+  "calls": 50
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 40,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.1428571428571428,
+  "q_vs_local": 1.6,
+  "own_gt": 35,
+  "calls": 50
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 15.0,
+  "own_gt": 7,
+  "calls": 517
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 10.0,
+  "own_gt": 3,
+  "calls": 517
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 2.2222222222222223,
+  "q_vs_local": 2.5,
+  "own_gt": 9,
+  "calls": 517
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 1.3,
+  "q_vs_local": 1.5,
+  "own_gt": 26,
+  "calls": 517
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 80,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 1.05,
+  "q_vs_local": 1.0810810810810811,
+  "own_gt": 84,
+  "calls": 517
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 3.9,
+  "q_vs_local": 3.4,
+  "own_gt": 78,
+  "calls": 517
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 180,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.2444444444444445,
+  "q_vs_local": 1.1538461538461537,
+  "own_gt": 224,
+  "calls": 517
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 200,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 1.3986013986013985,
+  "q_vs_local": 1.435,
+  "own_gt": 143,
+  "calls": 517
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 80,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 3.8095238095238093,
+  "q_vs_local": 1.3559322033898304,
+  "own_gt": 21,
+  "calls": 517
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 50
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 10.0,
+  "q_vs_local": 11.0,
+  "own_gt": 10,
+  "calls": 50
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 2.857142857142857,
+  "q_vs_local": 5.0,
+  "own_gt": 7,
+  "calls": 50
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1399,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 1.047891350964975,
+  "q_vs_local": 2.252818035426731,
+  "own_gt": 1466,
+  "calls": 517
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 840,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 1.4310051107325383,
+  "q_vs_local": 6.043165467625899,
+  "own_gt": 587,
+  "calls": 517
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 380,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.2101910828025477,
+  "q_vs_local": 1.4671814671814671,
+  "own_gt": 314,
+  "calls": 517
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 340,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 1.111764705882353,
+  "q_vs_local": 3.2588235294117647,
+  "own_gt": 378,
+  "calls": 517
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 180,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 2.0388888888888888,
+  "q_vs_local": 1.8,
+  "own_gt": 367,
+  "calls": 517
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 840,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 1.0166666666666666,
+  "q_vs_local": 3.033333333333333,
+  "own_gt": 854,
+  "calls": 517
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 120,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.0916666666666666,
+  "q_vs_local": 1.1428571428571428,
+  "own_gt": 131,
+  "calls": 50
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 840,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.0357583230579532,
+  "q_vs_local": 1.0132689987937273,
+  "own_gt": 811,
+  "calls": 50
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 220,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.2154696132596685,
+  "q_vs_local": 1.0185185185185186,
+  "own_gt": 181,
+  "calls": 50
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 880,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 1.058965102286402,
+  "q_vs_local": 4.861878453038674,
+  "own_gt": 831,
+  "calls": 50
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 140,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 2.0,
+  "q_vs_local": 1.9,
+  "own_gt": 70,
+  "calls": 50
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1000,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.0070493454179255,
+  "q_vs_local": 1.0080645161290323,
+  "own_gt": 993,
+  "calls": 50
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 40,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 1.9,
+  "q_vs_local": 6.0,
+  "own_gt": 76,
+  "calls": 50
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 640,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.144901610017889,
+  "q_vs_local": 1.200750469043152,
+  "own_gt": 559,
+  "calls": 50
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 100,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 1.27,
+  "q_vs_local": 1.0101010101010102,
+  "own_gt": 127,
+  "calls": 50
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 146.0,
+  "own_gt": 7,
+  "calls": 50
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 200,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 1.342281879194631,
+  "q_vs_local": 1.7241379310344827,
+  "own_gt": 149,
+  "calls": 50
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 240,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.1833333333333333,
+  "q_vs_local": 1.0166666666666666,
+  "own_gt": 284,
+  "calls": 517
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 180,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.1555555555555554,
+  "q_vs_local": 1.2222222222222223,
+  "own_gt": 208,
+  "calls": 517
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 980,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.1556603773584906,
+  "q_vs_local": 1.683673469387755,
+  "own_gt": 848,
+  "calls": 517
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 8.0,
+  "q_vs_local": 83.0,
+  "own_gt": 8,
+  "calls": 50
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 80,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 1.525,
+  "q_vs_local": 1.4375,
+  "own_gt": 122,
+  "calls": 50
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 40,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 1.9047619047619047,
+  "q_vs_local": 2.1052631578947367,
+  "own_gt": 21,
+  "calls": 50
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 20,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 1.45,
+  "q_vs_local": 1.75,
+  "own_gt": 29,
+  "calls": 50
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 6.0,
+  "q_vs_local": 16.0,
+  "own_gt": 6,
+  "calls": 50
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 3.0,
+  "own_gt": 0,
+  "calls": 50
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 50
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 5.0,
+  "own_gt": 7,
+  "calls": 50
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 1,
+  "calls": 50
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 3,
+  "calls": 50
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 50
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 5%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 50
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 530,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.147186147186147,
+  "q_vs_local": 1.2832929782082325,
+  "own_gt": 462,
+  "calls": 100
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 30,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 1.1333333333333333,
+  "q_vs_local": 10.1,
+  "own_gt": 34,
+  "calls": 100
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 30,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 2.1,
+  "q_vs_local": 1.25,
+  "own_gt": 63,
+  "calls": 100
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.4285714285714286,
+  "own_gt": 10,
+  "calls": 100
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 20,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 1.4,
+  "q_vs_local": 4.0,
+  "own_gt": 28,
+  "calls": 100
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 30,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 1.2,
+  "q_vs_local": 1.1666666666666667,
+  "own_gt": 36,
+  "calls": 100
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.190909090909091,
+  "q_vs_local": 1.1,
+  "own_gt": 131,
+  "calls": 1034
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 130,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.5,
+  "q_vs_local": 1.0615384615384615,
+  "own_gt": 195,
+  "calls": 100
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 970,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.0051546391752577,
+  "q_vs_local": 1.1990111248454882,
+  "own_gt": 975,
+  "calls": 100
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 70,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 1.627906976744186,
+  "q_vs_local": 5.142857142857143,
+  "own_gt": 43,
+  "calls": 100
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 50,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 1.16,
+  "q_vs_local": 7.142857142857143,
+  "own_gt": 58,
+  "calls": 100
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 20,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 1.8181818181818181,
+  "q_vs_local": 2.0,
+  "own_gt": 11,
+  "calls": 100
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1000,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1135857461024499,
+  "own_gt": 1000,
+  "calls": 100
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 740,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.112781954887218,
+  "q_vs_local": 1.027027027027027,
+  "own_gt": 665,
+  "calls": 100
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 90,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 1.3432835820895523,
+  "q_vs_local": 1.0975609756097562,
+  "own_gt": 67,
+  "calls": 100
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 100,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 1.2820512820512822,
+  "q_vs_local": 1.6129032258064515,
+  "own_gt": 78,
+  "calls": 100
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 170,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 1.25,
+  "q_vs_local": 1.0559006211180124,
+  "own_gt": 136,
+  "calls": 100
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 50,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 2.0,
+  "own_gt": 35,
+  "calls": 100
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 15.0,
+  "own_gt": 7,
+  "calls": 1034
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 10.0,
+  "own_gt": 3,
+  "calls": 1034
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 1.1111111111111112,
+  "q_vs_local": 1.25,
+  "own_gt": 9,
+  "calls": 1034
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 2.6,
+  "q_vs_local": 3.0,
+  "own_gt": 26,
+  "calls": 1034
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 100,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 1.1904761904761905,
+  "q_vs_local": 1.3513513513513513,
+  "own_gt": 84,
+  "calls": 1034
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 70,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 1.1142857142857143,
+  "q_vs_local": 1.0294117647058822,
+  "own_gt": 78,
+  "calls": 1034
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 210,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.0666666666666667,
+  "q_vs_local": 1.3461538461538463,
+  "own_gt": 224,
+  "calls": 1034
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 200,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 1.3986013986013985,
+  "q_vs_local": 1.435,
+  "own_gt": 143,
+  "calls": 1034
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 40,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 1.9047619047619047,
+  "q_vs_local": 1.475,
+  "own_gt": 21,
+  "calls": 1034
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 20,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 2.0,
+  "q_vs_local": 1.8181818181818181,
+  "own_gt": 10,
+  "calls": 100
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 2.5,
+  "own_gt": 7,
+  "calls": 100
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1429,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 1.0258922323303008,
+  "q_vs_local": 2.3011272141706924,
+  "own_gt": 1466,
+  "calls": 1034
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 740,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 1.2606473594548553,
+  "q_vs_local": 5.323741007194244,
+  "own_gt": 587,
+  "calls": 1034
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 340,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.0828025477707006,
+  "q_vs_local": 1.3127413127413128,
+  "own_gt": 314,
+  "calls": 1034
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 400,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 1.0582010582010581,
+  "q_vs_local": 2.77,
+  "own_gt": 378,
+  "calls": 1034
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 360,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 1.0194444444444444,
+  "q_vs_local": 1.1111111111111112,
+  "own_gt": 367,
+  "calls": 1034
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 870,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 1.018735362997658,
+  "q_vs_local": 2.928735632183908,
+  "own_gt": 854,
+  "calls": 1034
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 100,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.31,
+  "q_vs_local": 1.05,
+  "own_gt": 131,
+  "calls": 100
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 880,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.0850801479654748,
+  "q_vs_local": 1.0615199034981906,
+  "own_gt": 811,
+  "calls": 100
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 250,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.3812154696132597,
+  "q_vs_local": 1.1574074074074074,
+  "own_gt": 181,
+  "calls": 100
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 850,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 1.022864019253911,
+  "q_vs_local": 4.696132596685083,
+  "own_gt": 831,
+  "calls": 100
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 1.5714285714285714,
+  "q_vs_local": 2.418181818181818,
+  "own_gt": 70,
+  "calls": 100
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 990,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.003030303030303,
+  "q_vs_local": 1.002020202020202,
+  "own_gt": 993,
+  "calls": 100
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 1.4473684210526316,
+  "q_vs_local": 2.1818181818181817,
+  "own_gt": 76,
+  "calls": 100
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 580,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.037567084078712,
+  "q_vs_local": 1.0881801125703565,
+  "own_gt": 559,
+  "calls": 100
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 100,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 1.27,
+  "q_vs_local": 1.0101010101010102,
+  "own_gt": 127,
+  "calls": 100
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 146.0,
+  "own_gt": 7,
+  "calls": 100
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 170,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 1.1409395973154361,
+  "q_vs_local": 1.4655172413793103,
+  "own_gt": 149,
+  "calls": 100
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 240,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.1833333333333333,
+  "q_vs_local": 1.0166666666666666,
+  "own_gt": 284,
+  "calls": 1034
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 210,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.0096153846153846,
+  "q_vs_local": 1.0476190476190477,
+  "own_gt": 208,
+  "calls": 1034
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 970,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.1438679245283019,
+  "q_vs_local": 1.7010309278350515,
+  "own_gt": 848,
+  "calls": 1034
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 1.25,
+  "q_vs_local": 8.3,
+  "own_gt": 8,
+  "calls": 100
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 90,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 1.3555555555555556,
+  "q_vs_local": 1.2777777777777777,
+  "own_gt": 122,
+  "calls": 100
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 20,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 1.05,
+  "q_vs_local": 1.0526315789473684,
+  "own_gt": 21,
+  "calls": 100
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 2.9,
+  "q_vs_local": 3.5,
+  "own_gt": 29,
+  "calls": 100
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 6.0,
+  "q_vs_local": 16.0,
+  "own_gt": 6,
+  "calls": 100
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 3.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 2.0,
+  "own_gt": 7,
+  "calls": 100
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 1,
+  "calls": 100
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 3,
+  "calls": 100
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 493,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.067099567099567,
+  "q_vs_local": 1.1937046004842615,
+  "own_gt": 462,
+  "calls": 150
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 20,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 1.7,
+  "q_vs_local": 15.15,
+  "own_gt": 34,
+  "calls": 150
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 33,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 1.9090909090909092,
+  "q_vs_local": 1.375,
+  "own_gt": 63,
+  "calls": 150
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 7,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 1.0,
+  "own_gt": 10,
+  "calls": 150
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 13,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 2.1538461538461537,
+  "q_vs_local": 2.6,
+  "own_gt": 28,
+  "calls": 150
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 20,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 1.8,
+  "q_vs_local": 1.75,
+  "own_gt": 36,
+  "calls": 150
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 153,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.16793893129771,
+  "q_vs_local": 1.53,
+  "own_gt": 131,
+  "calls": 1550
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 127,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.5354330708661417,
+  "q_vs_local": 1.0866141732283465,
+  "own_gt": 195,
+  "calls": 150
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 980,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.005128205128205,
+  "q_vs_local": 1.211372064276885,
+  "own_gt": 975,
+  "calls": 150
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 40,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 1.075,
+  "q_vs_local": 9.0,
+  "own_gt": 43,
+  "calls": 150
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 47,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 1.2340425531914894,
+  "q_vs_local": 6.714285714285714,
+  "own_gt": 58,
+  "calls": 150
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 13,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 1.1818181818181819,
+  "q_vs_local": 1.3,
+  "own_gt": 11,
+  "calls": 150
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1000,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1135857461024499,
+  "own_gt": 1000,
+  "calls": 150
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 693,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.0421052631578946,
+  "q_vs_local": 1.0966810966810967,
+  "own_gt": 665,
+  "calls": 150
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 80,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 1.1940298507462686,
+  "q_vs_local": 1.025,
+  "own_gt": 67,
+  "calls": 150
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 80,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 1.0256410256410255,
+  "q_vs_local": 1.2903225806451613,
+  "own_gt": 78,
+  "calls": 150
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 167,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 1.2279411764705883,
+  "q_vs_local": 1.0372670807453417,
+  "own_gt": 136,
+  "calls": 150
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 33,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.0606060606060606,
+  "q_vs_local": 1.32,
+  "own_gt": 35,
+  "calls": 150
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 15.0,
+  "own_gt": 7,
+  "calls": 1550
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 10.0,
+  "own_gt": 3,
+  "calls": 1550
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 7,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 1.2857142857142858,
+  "q_vs_local": 1.1428571428571428,
+  "own_gt": 9,
+  "calls": 1550
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 20,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 1.3,
+  "q_vs_local": 1.5,
+  "own_gt": 26,
+  "calls": 1550
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 80,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 1.05,
+  "q_vs_local": 1.0810810810810811,
+  "own_gt": 84,
+  "calls": 1550
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 87,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 1.1153846153846154,
+  "q_vs_local": 1.2794117647058822,
+  "own_gt": 78,
+  "calls": 1550
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 260,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.1607142857142858,
+  "q_vs_local": 1.6666666666666667,
+  "own_gt": 224,
+  "calls": 1550
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 180,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 1.2587412587412588,
+  "q_vs_local": 1.5944444444444446,
+  "own_gt": 143,
+  "calls": 1550
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 33,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 1.5714285714285714,
+  "q_vs_local": 1.7878787878787878,
+  "own_gt": 21,
+  "calls": 1550
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 150
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 13,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 1.3,
+  "q_vs_local": 1.1818181818181819,
+  "own_gt": 10,
+  "calls": 150
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 4.0,
+  "own_gt": 7,
+  "calls": 150
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1434,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 1.0223152022315203,
+  "q_vs_local": 2.3091787439613527,
+  "own_gt": 1466,
+  "calls": 1550
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 700,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 1.192504258943782,
+  "q_vs_local": 5.0359712230215825,
+  "own_gt": 587,
+  "calls": 1550
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 347,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.105095541401274,
+  "q_vs_local": 1.3397683397683398,
+  "own_gt": 314,
+  "calls": 1550
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 420,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 1.1111111111111112,
+  "q_vs_local": 2.638095238095238,
+  "own_gt": 378,
+  "calls": 1550
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 347,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 1.057636887608069,
+  "q_vs_local": 1.0709876543209877,
+  "own_gt": 367,
+  "calls": 1550
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 880,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 1.0304449648711944,
+  "q_vs_local": 2.8954545454545455,
+  "own_gt": 854,
+  "calls": 1550
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 93,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.4086021505376345,
+  "q_vs_local": 1.1290322580645162,
+  "own_gt": 131,
+  "calls": 150
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 847,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.0443896424167693,
+  "q_vs_local": 1.0217129071170084,
+  "own_gt": 811,
+  "calls": 150
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 267,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.4751381215469612,
+  "q_vs_local": 1.2361111111111112,
+  "own_gt": 181,
+  "calls": 150
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 867,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 1.0433212996389891,
+  "q_vs_local": 4.790055248618785,
+  "own_gt": 831,
+  "calls": 150
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 107,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 1.5285714285714285,
+  "q_vs_local": 2.485981308411215,
+  "own_gt": 70,
+  "calls": 150
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 987,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.006079027355623,
+  "q_vs_local": 1.005065856129686,
+  "own_gt": 993,
+  "calls": 150
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 113,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 1.486842105263158,
+  "q_vs_local": 2.1238938053097347,
+  "own_gt": 76,
+  "calls": 150
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 593,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.0608228980322003,
+  "q_vs_local": 1.1125703564727956,
+  "own_gt": 559,
+  "calls": 150
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 107,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 1.1869158878504673,
+  "q_vs_local": 1.0808080808080809,
+  "own_gt": 127,
+  "calls": 150
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 13,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 1.8571428571428572,
+  "q_vs_local": 11.23076923076923,
+  "own_gt": 7,
+  "calls": 150
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 153,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 1.0268456375838926,
+  "q_vs_local": 1.3189655172413792,
+  "own_gt": 149,
+  "calls": 150
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 260,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.0923076923076922,
+  "q_vs_local": 1.0655737704918034,
+  "own_gt": 284,
+  "calls": 1550
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 187,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.1122994652406417,
+  "q_vs_local": 1.1764705882352942,
+  "own_gt": 208,
+  "calls": 1550
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 973,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.1474056603773586,
+  "q_vs_local": 1.6957862281603289,
+  "own_gt": 848,
+  "calls": 1550
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 7,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 1.1428571428571428,
+  "q_vs_local": 11.857142857142858,
+  "own_gt": 8,
+  "calls": 150
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 147,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 1.2049180327868851,
+  "q_vs_local": 1.2782608695652173,
+  "own_gt": 122,
+  "calls": 150
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 13,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 1.6153846153846154,
+  "q_vs_local": 1.4615384615384615,
+  "own_gt": 21,
+  "calls": 150
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 20,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 1.45,
+  "q_vs_local": 1.75,
+  "own_gt": 29,
+  "calls": 150
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 7,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 1.1666666666666667,
+  "q_vs_local": 2.2857142857142856,
+  "own_gt": 6,
+  "calls": 150
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 3.0,
+  "own_gt": 0,
+  "calls": 150
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 150
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 7,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.4,
+  "own_gt": 7,
+  "calls": 150
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 1,
+  "calls": 150
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 3,
+  "calls": 150
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 150
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 15%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 150
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 470,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.0173160173160174,
+  "q_vs_local": 1.1380145278450364,
+  "own_gt": 462,
+  "calls": 200
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 25,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 1.36,
+  "q_vs_local": 12.12,
+  "own_gt": 34,
+  "calls": 200
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 30,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 2.1,
+  "q_vs_local": 1.25,
+  "own_gt": 63,
+  "calls": 200
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 2.0,
+  "q_vs_local": 1.4,
+  "own_gt": 10,
+  "calls": 200
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 35,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 1.25,
+  "q_vs_local": 7.0,
+  "own_gt": 28,
+  "calls": 200
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 25,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 1.44,
+  "q_vs_local": 1.4,
+  "own_gt": 36,
+  "calls": 200
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 155,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.183206106870229,
+  "q_vs_local": 1.55,
+  "own_gt": 131,
+  "calls": 2067
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 135,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.4444444444444444,
+  "q_vs_local": 1.0222222222222221,
+  "own_gt": 195,
+  "calls": 200
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 980,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.005128205128205,
+  "q_vs_local": 1.211372064276885,
+  "own_gt": 975,
+  "calls": 200
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 45,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 1.0465116279069768,
+  "q_vs_local": 8.0,
+  "own_gt": 43,
+  "calls": 200
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 35,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 1.6571428571428573,
+  "q_vs_local": 5.0,
+  "own_gt": 58,
+  "calls": 200
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 15,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 1.3636363636363635,
+  "q_vs_local": 1.5,
+  "own_gt": 11,
+  "calls": 200
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1000,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1135857461024499,
+  "own_gt": 1000,
+  "calls": 200
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 695,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.0451127819548873,
+  "q_vs_local": 1.0935251798561152,
+  "own_gt": 665,
+  "calls": 200
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 70,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 1.044776119402985,
+  "q_vs_local": 1.1714285714285715,
+  "own_gt": 67,
+  "calls": 200
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 90,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 1.1538461538461537,
+  "q_vs_local": 1.4516129032258065,
+  "own_gt": 78,
+  "calls": 200
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 185,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 1.3602941176470589,
+  "q_vs_local": 1.1490683229813665,
+  "own_gt": 136,
+  "calls": 200
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 30,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.1666666666666667,
+  "q_vs_local": 1.2,
+  "own_gt": 35,
+  "calls": 200
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 1.5,
+  "own_gt": 7,
+  "calls": 2067
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 1.6666666666666667,
+  "q_vs_local": 2.0,
+  "own_gt": 3,
+  "calls": 2067
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 1.8,
+  "q_vs_local": 1.6,
+  "own_gt": 9,
+  "calls": 2067
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 15,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 1.7333333333333334,
+  "q_vs_local": 2.0,
+  "own_gt": 26,
+  "calls": 2067
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 80,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 1.05,
+  "q_vs_local": 1.0810810810810811,
+  "own_gt": 84,
+  "calls": 2067
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 100,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 1.2820512820512822,
+  "q_vs_local": 1.4705882352941178,
+  "own_gt": 78,
+  "calls": 2067
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 245,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.09375,
+  "q_vs_local": 1.5705128205128205,
+  "own_gt": 224,
+  "calls": 2067
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 185,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 1.2937062937062938,
+  "q_vs_local": 1.5513513513513513,
+  "own_gt": 143,
+  "calls": 2067
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 30,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 1.9666666666666666,
+  "own_gt": 21,
+  "calls": 2067
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1,
+  "own_gt": 10,
+  "calls": 200
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 1.4,
+  "q_vs_local": 1.25,
+  "own_gt": 7,
+  "calls": 200
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1390,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 1.0546762589928058,
+  "q_vs_local": 2.238325281803543,
+  "own_gt": 1466,
+  "calls": 2067
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 640,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 1.090289608177172,
+  "q_vs_local": 4.60431654676259,
+  "own_gt": 587,
+  "calls": 2067
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 335,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.0668789808917198,
+  "q_vs_local": 1.2934362934362935,
+  "own_gt": 314,
+  "calls": 2067
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 430,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 1.1375661375661377,
+  "q_vs_local": 2.5767441860465117,
+  "own_gt": 378,
+  "calls": 2067
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 400,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 1.0899182561307903,
+  "q_vs_local": 1.2345679012345678,
+  "own_gt": 367,
+  "calls": 2067
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 830,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 1.0289156626506024,
+  "q_vs_local": 3.0698795180722893,
+  "own_gt": 854,
+  "calls": 2067
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 95,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.3789473684210527,
+  "q_vs_local": 1.105263157894737,
+  "own_gt": 131,
+  "calls": 200
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 830,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.0234278668310728,
+  "q_vs_local": 1.0012062726176116,
+  "own_gt": 811,
+  "calls": 200
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 225,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.2430939226519337,
+  "q_vs_local": 1.0416666666666667,
+  "own_gt": 181,
+  "calls": 200
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 860,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 1.0348977135980746,
+  "q_vs_local": 4.751381215469613,
+  "own_gt": 831,
+  "calls": 200
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 80,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 1.1428571428571428,
+  "q_vs_local": 3.325,
+  "own_gt": 70,
+  "calls": 200
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 990,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.003030303030303,
+  "q_vs_local": 1.002020202020202,
+  "own_gt": 993,
+  "calls": 200
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 120,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 1.5789473684210527,
+  "q_vs_local": 2.0,
+  "own_gt": 76,
+  "calls": 200
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 580,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.037567084078712,
+  "q_vs_local": 1.0881801125703565,
+  "own_gt": 559,
+  "calls": 200
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 115,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 1.1043478260869566,
+  "q_vs_local": 1.1616161616161615,
+  "own_gt": 127,
+  "calls": 200
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 15,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 2.142857142857143,
+  "q_vs_local": 9.733333333333333,
+  "own_gt": 7,
+  "calls": 200
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 150,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 1.0067114093959733,
+  "q_vs_local": 1.293103448275862,
+  "own_gt": 149,
+  "calls": 200
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 255,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.1137254901960785,
+  "q_vs_local": 1.0450819672131149,
+  "own_gt": 284,
+  "calls": 2067
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 205,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.0146341463414634,
+  "q_vs_local": 1.0731707317073171,
+  "own_gt": 208,
+  "calls": 2067
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 935,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.1025943396226414,
+  "q_vs_local": 1.7647058823529411,
+  "own_gt": 848,
+  "calls": 2067
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 1.25,
+  "q_vs_local": 8.3,
+  "own_gt": 8,
+  "calls": 200
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 150,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 1.2295081967213115,
+  "q_vs_local": 1.3043478260869565,
+  "own_gt": 122,
+  "calls": 200
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 2.1,
+  "q_vs_local": 1.9,
+  "own_gt": 21,
+  "calls": 200
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 15,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 1.9333333333333333,
+  "q_vs_local": 2.3333333333333335,
+  "own_gt": 29,
+  "calls": 200
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 1.2,
+  "q_vs_local": 3.2,
+  "own_gt": 6,
+  "calls": 200
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 3.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 1.4,
+  "q_vs_local": 1.0,
+  "own_gt": 7,
+  "calls": 200
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 1,
+  "calls": 200
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 3,
+  "calls": 200
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 32,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 14.4375,
+  "q_vs_local": 12.90625,
+  "own_gt": 462,
+  "calls": 32
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 32,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 1.0625,
+  "q_vs_local": 9.46875,
+  "own_gt": 34,
+  "calls": 32
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 63.0,
+  "q_vs_local": 24.0,
+  "own_gt": 63,
+  "calls": 32
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 157,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 4.361111111111111,
+  "q_vs_local": 4.485714285714286,
+  "own_gt": 36,
+  "calls": 32
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 131.0,
+  "q_vs_local": 100.0,
+  "own_gt": 131,
+  "calls": 32
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 195.0,
+  "q_vs_local": 138.0,
+  "own_gt": 195,
+  "calls": 32
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 975.0,
+  "q_vs_local": 809.0,
+  "own_gt": 975,
+  "calls": 32
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 43.0,
+  "q_vs_local": 360.0,
+  "own_gt": 43,
+  "calls": 32
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 531,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 9.155172413793103,
+  "q_vs_local": 75.85714285714286,
+  "own_gt": 58,
+  "calls": 32
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 11.0,
+  "q_vs_local": 10.0,
+  "own_gt": 11,
+  "calls": 32
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1000.0,
+  "q_vs_local": 898.0,
+  "own_gt": 1000,
+  "calls": 32
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 375,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.7733333333333334,
+  "q_vs_local": 2.026666666666667,
+  "own_gt": 665,
+  "calls": 32
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 32,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 2.09375,
+  "q_vs_local": 2.5625,
+  "own_gt": 67,
+  "calls": 32
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 32,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 2.4375,
+  "q_vs_local": 1.9375,
+  "own_gt": 78,
+  "calls": 32
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 63,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 2.1587301587301586,
+  "q_vs_local": 2.5555555555555554,
+  "own_gt": 136,
+  "calls": 32
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 63,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.8,
+  "q_vs_local": 2.52,
+  "own_gt": 35,
+  "calls": 32
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 15.0,
+  "own_gt": 7,
+  "calls": 32
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 10.0,
+  "own_gt": 3,
+  "calls": 32
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 323,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 4.538699690402477,
+  "q_vs_local": 1.9226006191950464,
+  "own_gt": 1466,
+  "calls": 32
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 323,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 1.8173374613003095,
+  "q_vs_local": 2.323741007194245,
+  "own_gt": 587,
+  "calls": 32
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1292,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 4.114649681528663,
+  "q_vs_local": 4.988416988416988,
+  "own_gt": 314,
+  "calls": 32
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 969,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 1.1346604215456675,
+  "q_vs_local": 2.629514963880289,
+  "own_gt": 854,
+  "calls": 32
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 188,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.4351145038167938,
+  "q_vs_local": 1.7904761904761906,
+  "own_gt": 131,
+  "calls": 32
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 250,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 3.244,
+  "q_vs_local": 3.316,
+  "own_gt": 811,
+  "calls": 32
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 63,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 2.873015873015873,
+  "q_vs_local": 3.4285714285714284,
+  "own_gt": 181,
+  "calls": 32
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 188,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 4.420212765957447,
+  "q_vs_local": 1.0386740331491713,
+  "own_gt": 831,
+  "calls": 32
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 70.0,
+  "q_vs_local": 266.0,
+  "own_gt": 70,
+  "calls": 32
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 993.0,
+  "q_vs_local": 992.0,
+  "own_gt": 993,
+  "calls": 32
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 1,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 284.0,
+  "q_vs_local": 244.0,
+  "own_gt": 284,
+  "calls": 32
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 646,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 3.105769230769231,
+  "q_vs_local": 2.9363636363636365,
+  "own_gt": 208,
+  "calls": 32
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "gpt",
+  "alg": "Semantic Histogram",
+  "est": 969,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.142688679245283,
+  "q_vs_local": 1.7027863777089782,
+  "own_gt": 848,
+  "calls": 32
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 350,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.32,
+  "q_vs_local": 1.18,
+  "own_gt": 413,
+  "calls": 100
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 280,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 8.235294117647058,
+  "q_vs_local": 1.082142857142857,
+  "own_gt": 303,
+  "calls": 100
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 6.3,
+  "q_vs_local": 2.4,
+  "own_gt": 24,
+  "calls": 100
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.4285714285714286,
+  "own_gt": 7,
+  "calls": 100
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 28.0,
+  "q_vs_local": 5.0,
+  "own_gt": 5,
+  "calls": 100
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 30,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 1.2,
+  "q_vs_local": 1.1666666666666667,
+  "own_gt": 35,
+  "calls": 100
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 100,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.31,
+  "q_vs_local": 1.0,
+  "own_gt": 100,
+  "calls": 1034
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 170,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.1470588235294117,
+  "q_vs_local": 1.2318840579710144,
+  "own_gt": 138,
+  "calls": 100
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 790,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.2341772151898733,
+  "q_vs_local": 1.0240506329113923,
+  "own_gt": 809,
+  "calls": 100
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 340,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 7.906976744186046,
+  "q_vs_local": 1.0588235294117647,
+  "own_gt": 360,
+  "calls": 100
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 58.0,
+  "q_vs_local": 7.0,
+  "own_gt": 7,
+  "calls": 100
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 20,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 1.8181818181818181,
+  "q_vs_local": 2.0,
+  "own_gt": 10,
+  "calls": 100
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 880,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.1363636363636365,
+  "q_vs_local": 1.0204545454545455,
+  "own_gt": 898,
+  "calls": 100
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 790,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.1879699248120301,
+  "q_vs_local": 1.0394736842105263,
+  "own_gt": 760,
+  "calls": 100
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 1.6417910447761195,
+  "q_vs_local": 1.3414634146341464,
+  "own_gt": 82,
+  "calls": 100
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 60,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 1.3,
+  "q_vs_local": 1.0333333333333334,
+  "own_gt": 62,
+  "calls": 100
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 160,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 1.1764705882352942,
+  "q_vs_local": 1.00625,
+  "own_gt": 161,
+  "calls": 100
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 30,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.1666666666666667,
+  "q_vs_local": 1.2,
+  "own_gt": 25,
+  "calls": 100
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 10,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 1.5,
+  "own_gt": 15,
+  "calls": 1034
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 10.0,
+  "own_gt": 10,
+  "calls": 1034
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 9.0,
+  "q_vs_local": 8.0,
+  "own_gt": 8,
+  "calls": 1034
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 26.0,
+  "q_vs_local": 30.0,
+  "own_gt": 30,
+  "calls": 1034
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 100,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 1.1904761904761905,
+  "q_vs_local": 1.3513513513513513,
+  "own_gt": 74,
+  "calls": 1034
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 1.4102564102564104,
+  "q_vs_local": 1.6176470588235294,
+  "own_gt": 68,
+  "calls": 1034
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 170,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.3176470588235294,
+  "q_vs_local": 1.0897435897435896,
+  "own_gt": 156,
+  "calls": 1034
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 280,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 1.9580419580419581,
+  "q_vs_local": 1.025,
+  "own_gt": 287,
+  "calls": 1034
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 70,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 3.3333333333333335,
+  "q_vs_local": 1.1864406779661016,
+  "own_gt": 59,
+  "calls": 1034
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 20,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 2.0,
+  "q_vs_local": 1.8181818181818181,
+  "own_gt": 11,
+  "calls": 100
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 4.0,
+  "own_gt": 4,
+  "calls": 100
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 690,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 2.1246376811594203,
+  "q_vs_local": 1.1111111111111112,
+  "own_gt": 621,
+  "calls": 1034
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 180,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 3.261111111111111,
+  "q_vs_local": 1.2949640287769784,
+  "own_gt": 139,
+  "calls": 1034
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 340,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.0828025477707006,
+  "q_vs_local": 1.3127413127413128,
+  "own_gt": 259,
+  "calls": 1034
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1089,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 2.880952380952381,
+  "q_vs_local": 1.017447199265381,
+  "own_gt": 1108,
+  "calls": 1034
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1069,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 2.912806539509537,
+  "q_vs_local": 3.299382716049383,
+  "own_gt": 324,
+  "calls": 1034
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 2639,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 3.0901639344262297,
+  "q_vs_local": 1.0357142857142858,
+  "own_gt": 2548,
+  "calls": 1034
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 80,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.6375,
+  "q_vs_local": 1.3125,
+  "own_gt": 105,
+  "calls": 100
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 870,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.0727496917385944,
+  "q_vs_local": 1.0494571773220749,
+  "own_gt": 829,
+  "calls": 100
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 240,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.3259668508287292,
+  "q_vs_local": 1.1111111111111112,
+  "own_gt": 216,
+  "calls": 100
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 180,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 4.616666666666666,
+  "q_vs_local": 1.0055555555555555,
+  "own_gt": 181,
+  "calls": 100
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 300,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 4.285714285714286,
+  "q_vs_local": 1.1278195488721805,
+  "own_gt": 266,
+  "calls": 100
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 990,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.003030303030303,
+  "q_vs_local": 1.002020202020202,
+  "own_gt": 992,
+  "calls": 100
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 300,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 3.9473684210526314,
+  "q_vs_local": 1.25,
+  "own_gt": 240,
+  "calls": 100
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 500,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.118,
+  "q_vs_local": 1.066,
+  "own_gt": 533,
+  "calls": 100
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 1.1545454545454545,
+  "q_vs_local": 1.1111111111111112,
+  "own_gt": 99,
+  "calls": 100
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 140,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 20.0,
+  "q_vs_local": 1.042857142857143,
+  "own_gt": 146,
+  "calls": 100
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 1.3545454545454545,
+  "q_vs_local": 1.0545454545454545,
+  "own_gt": 116,
+  "calls": 100
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 190,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.4947368421052631,
+  "q_vs_local": 1.2842105263157895,
+  "own_gt": 244,
+  "calls": 1034
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 200,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.04,
+  "q_vs_local": 1.1,
+  "own_gt": 220,
+  "calls": 1034
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1659,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.9563679245283019,
+  "q_vs_local": 1.0054545454545454,
+  "own_gt": 1650,
+  "calls": 1034
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 110,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 13.75,
+  "q_vs_local": 1.3253012048192772,
+  "own_gt": 83,
+  "calls": 100
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 120,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 1.0166666666666666,
+  "q_vs_local": 1.0434782608695652,
+  "own_gt": 115,
+  "calls": 100
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 30,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 1.4285714285714286,
+  "q_vs_local": 1.5789473684210527,
+  "own_gt": 19,
+  "calls": 100
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 50,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 1.7241379310344827,
+  "q_vs_local": 1.4285714285714286,
+  "own_gt": 35,
+  "calls": 100
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 6.0,
+  "q_vs_local": 16.0,
+  "own_gt": 16,
+  "calls": 100
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 3.0,
+  "own_gt": 3,
+  "calls": 100
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 5.0,
+  "own_gt": 5,
+  "calls": 100
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 2,
+  "calls": 100
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 10%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 100
+ },
+ {
+  "id": 0,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 365,
+  "gt_gpt": 462,
+  "gt_local": 413,
+  "q_vs_gpt": 1.2657534246575342,
+  "q_vs_local": 1.1315068493150684,
+  "own_gt": 413,
+  "calls": 200
+ },
+ {
+  "id": 1,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 315,
+  "gt_gpt": 34,
+  "gt_local": 303,
+  "q_vs_gpt": 9.264705882352942,
+  "q_vs_local": 1.0396039603960396,
+  "own_gt": 303,
+  "calls": 200
+ },
+ {
+  "id": 2,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 63,
+  "gt_local": 24,
+  "q_vs_gpt": 6.3,
+  "q_vs_local": 2.4,
+  "own_gt": 24,
+  "calls": 200
+ },
+ {
+  "id": 3,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 10,
+  "gt_local": 7,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.4285714285714286,
+  "own_gt": 7,
+  "calls": 200
+ },
+ {
+  "id": 4,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 28,
+  "gt_local": 5,
+  "q_vs_gpt": 28.0,
+  "q_vs_local": 5.0,
+  "own_gt": 5,
+  "calls": 200
+ },
+ {
+  "id": 5,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 30,
+  "gt_gpt": 36,
+  "gt_local": 35,
+  "q_vs_gpt": 1.2,
+  "q_vs_local": 1.1666666666666667,
+  "own_gt": 35,
+  "calls": 200
+ },
+ {
+  "id": 6,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 105,
+  "gt_gpt": 131,
+  "gt_local": 100,
+  "q_vs_gpt": 1.2476190476190476,
+  "q_vs_local": 1.05,
+  "own_gt": 100,
+  "calls": 2067
+ },
+ {
+  "id": 7,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 130,
+  "gt_gpt": 195,
+  "gt_local": 138,
+  "q_vs_gpt": 1.5,
+  "q_vs_local": 1.0615384615384615,
+  "own_gt": 138,
+  "calls": 200
+ },
+ {
+  "id": 8,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 800,
+  "gt_gpt": 975,
+  "gt_local": 809,
+  "q_vs_gpt": 1.21875,
+  "q_vs_local": 1.01125,
+  "own_gt": 809,
+  "calls": 200
+ },
+ {
+  "id": 9,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 320,
+  "gt_gpt": 43,
+  "gt_local": 360,
+  "q_vs_gpt": 7.441860465116279,
+  "q_vs_local": 1.125,
+  "own_gt": 360,
+  "calls": 200
+ },
+ {
+  "id": 10,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 58,
+  "gt_local": 7,
+  "q_vs_gpt": 11.6,
+  "q_vs_local": 1.4,
+  "own_gt": 7,
+  "calls": 200
+ },
+ {
+  "id": 11,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 15,
+  "gt_gpt": 11,
+  "gt_local": 10,
+  "q_vs_gpt": 1.3636363636363635,
+  "q_vs_local": 1.5,
+  "own_gt": 10,
+  "calls": 200
+ },
+ {
+  "id": 12,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 870,
+  "gt_gpt": 1000,
+  "gt_local": 898,
+  "q_vs_gpt": 1.1494252873563218,
+  "q_vs_local": 1.032183908045977,
+  "own_gt": 898,
+  "calls": 200
+ },
+ {
+  "id": 13,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 780,
+  "gt_gpt": 665,
+  "gt_local": 760,
+  "q_vs_gpt": 1.1729323308270676,
+  "q_vs_local": 1.0263157894736843,
+  "own_gt": 760,
+  "calls": 200
+ },
+ {
+  "id": 14,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 95,
+  "gt_gpt": 67,
+  "gt_local": 82,
+  "q_vs_gpt": 1.4179104477611941,
+  "q_vs_local": 1.1585365853658536,
+  "own_gt": 82,
+  "calls": 200
+ },
+ {
+  "id": 15,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 70,
+  "gt_gpt": 78,
+  "gt_local": 62,
+  "q_vs_gpt": 1.1142857142857143,
+  "q_vs_local": 1.1290322580645162,
+  "own_gt": 62,
+  "calls": 200
+ },
+ {
+  "id": 16,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 160,
+  "gt_gpt": 136,
+  "gt_local": 161,
+  "q_vs_gpt": 1.1764705882352942,
+  "q_vs_local": 1.00625,
+  "own_gt": 161,
+  "calls": 200
+ },
+ {
+  "id": 17,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 25,
+  "gt_gpt": 35,
+  "gt_local": 25,
+  "q_vs_gpt": 1.4,
+  "q_vs_local": 1.0,
+  "own_gt": 25,
+  "calls": 200
+ },
+ {
+  "id": 18,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 30,
+  "gt_gpt": 7,
+  "gt_local": 15,
+  "q_vs_gpt": 4.285714285714286,
+  "q_vs_local": 2.0,
+  "own_gt": 15,
+  "calls": 2067
+ },
+ {
+  "id": 19,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 20,
+  "gt_gpt": 3,
+  "gt_local": 10,
+  "q_vs_gpt": 6.666666666666667,
+  "q_vs_local": 2.0,
+  "own_gt": 10,
+  "calls": 2067
+ },
+ {
+  "id": 20,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 9,
+  "gt_local": 8,
+  "q_vs_gpt": 9.0,
+  "q_vs_local": 8.0,
+  "own_gt": 8,
+  "calls": 2067
+ },
+ {
+  "id": 21,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 25,
+  "gt_gpt": 26,
+  "gt_local": 30,
+  "q_vs_gpt": 1.04,
+  "q_vs_local": 1.2,
+  "own_gt": 30,
+  "calls": 2067
+ },
+ {
+  "id": 22,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 75,
+  "gt_gpt": 84,
+  "gt_local": 74,
+  "q_vs_gpt": 1.12,
+  "q_vs_local": 1.0135135135135136,
+  "own_gt": 74,
+  "calls": 2067
+ },
+ {
+  "id": 23,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 130,
+  "gt_gpt": 78,
+  "gt_local": 68,
+  "q_vs_gpt": 1.6666666666666667,
+  "q_vs_local": 1.911764705882353,
+  "own_gt": 68,
+  "calls": 2067
+ },
+ {
+  "id": 24,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 175,
+  "gt_gpt": 224,
+  "gt_local": 156,
+  "q_vs_gpt": 1.28,
+  "q_vs_local": 1.1217948717948718,
+  "own_gt": 156,
+  "calls": 2067
+ },
+ {
+  "id": 25,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 320,
+  "gt_gpt": 143,
+  "gt_local": 287,
+  "q_vs_gpt": 2.237762237762238,
+  "q_vs_local": 1.1149825783972125,
+  "own_gt": 287,
+  "calls": 2067
+ },
+ {
+  "id": 26,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 65,
+  "gt_gpt": 21,
+  "gt_local": 59,
+  "q_vs_gpt": 3.0952380952380953,
+  "q_vs_local": 1.1016949152542372,
+  "own_gt": 59,
+  "calls": 2067
+ },
+ {
+  "id": 27,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 28,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 10,
+  "gt_gpt": 10,
+  "gt_local": 11,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.1,
+  "own_gt": 11,
+  "calls": 200
+ },
+ {
+  "id": 29,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 4,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 4.0,
+  "own_gt": 4,
+  "calls": 200
+ },
+ {
+  "id": 30,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 620,
+  "gt_gpt": 1466,
+  "gt_local": 621,
+  "q_vs_gpt": 2.3645161290322583,
+  "q_vs_local": 1.0016129032258065,
+  "own_gt": 621,
+  "calls": 2067
+ },
+ {
+  "id": 31,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 165,
+  "gt_gpt": 587,
+  "gt_local": 139,
+  "q_vs_gpt": 3.5575757575757576,
+  "q_vs_local": 1.1870503597122302,
+  "own_gt": 139,
+  "calls": 2067
+ },
+ {
+  "id": 32,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 315,
+  "gt_gpt": 314,
+  "gt_local": 259,
+  "q_vs_gpt": 1.0031847133757963,
+  "q_vs_local": 1.2162162162162162,
+  "own_gt": 259,
+  "calls": 2067
+ },
+ {
+  "id": 33,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1145,
+  "gt_gpt": 378,
+  "gt_local": 1108,
+  "q_vs_gpt": 3.0291005291005293,
+  "q_vs_local": 1.0333935018050542,
+  "own_gt": 1108,
+  "calls": 2067
+ },
+ {
+  "id": 34,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1020,
+  "gt_gpt": 367,
+  "gt_local": 324,
+  "q_vs_gpt": 2.779291553133515,
+  "q_vs_local": 3.1481481481481484,
+  "own_gt": 324,
+  "calls": 2067
+ },
+ {
+  "id": 35,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 2595,
+  "gt_gpt": 854,
+  "gt_local": 2548,
+  "q_vs_gpt": 3.03864168618267,
+  "q_vs_local": 1.0184458398744114,
+  "own_gt": 2548,
+  "calls": 2067
+ },
+ {
+  "id": 36,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 80,
+  "gt_gpt": 131,
+  "gt_local": 105,
+  "q_vs_gpt": 1.6375,
+  "q_vs_local": 1.3125,
+  "own_gt": 105,
+  "calls": 200
+ },
+ {
+  "id": 37,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 855,
+  "gt_gpt": 811,
+  "gt_local": 829,
+  "q_vs_gpt": 1.0542540073982738,
+  "q_vs_local": 1.031363088057901,
+  "own_gt": 829,
+  "calls": 200
+ },
+ {
+  "id": 38,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 245,
+  "gt_gpt": 181,
+  "gt_local": 216,
+  "q_vs_gpt": 1.3535911602209945,
+  "q_vs_local": 1.1342592592592593,
+  "own_gt": 216,
+  "calls": 200
+ },
+ {
+  "id": 39,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "lexical"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 170,
+  "gt_gpt": 831,
+  "gt_local": 181,
+  "q_vs_gpt": 4.8882352941176475,
+  "q_vs_local": 1.0647058823529412,
+  "own_gt": 181,
+  "calls": 200
+ },
+ {
+  "id": 40,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 265,
+  "gt_gpt": 70,
+  "gt_local": 266,
+  "q_vs_gpt": 3.7857142857142856,
+  "q_vs_local": 1.0037735849056604,
+  "own_gt": 266,
+  "calls": 200
+ },
+ {
+  "id": 41,
+  "type": "Simple Base-Table Predicate",
+  "cat": [
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 985,
+  "gt_gpt": 993,
+  "gt_local": 992,
+  "q_vs_gpt": 1.0081218274111674,
+  "q_vs_local": 1.0071065989847716,
+  "own_gt": 992,
+  "calls": 200
+ },
+ {
+  "id": 42,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 260,
+  "gt_gpt": 76,
+  "gt_local": 240,
+  "q_vs_gpt": 3.4210526315789473,
+  "q_vs_local": 1.0833333333333333,
+  "own_gt": 240,
+  "calls": 200
+ },
+ {
+  "id": 43,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 520,
+  "gt_gpt": 559,
+  "gt_local": 533,
+  "q_vs_gpt": 1.075,
+  "q_vs_local": 1.025,
+  "own_gt": 533,
+  "calls": 200
+ },
+ {
+  "id": 44,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 100,
+  "gt_gpt": 127,
+  "gt_local": 99,
+  "q_vs_gpt": 1.27,
+  "q_vs_local": 1.0101010101010102,
+  "own_gt": 99,
+  "calls": 200
+ },
+ {
+  "id": 45,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 135,
+  "gt_gpt": 7,
+  "gt_local": 146,
+  "q_vs_gpt": 19.285714285714285,
+  "q_vs_local": 1.0814814814814815,
+  "own_gt": 146,
+  "calls": 200
+ },
+ {
+  "id": 46,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "ordinal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 120,
+  "gt_gpt": 149,
+  "gt_local": 116,
+  "q_vs_gpt": 1.2416666666666667,
+  "q_vs_local": 1.0344827586206897,
+  "own_gt": 116,
+  "calls": 200
+ },
+ {
+  "id": 47,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 220,
+  "gt_gpt": 284,
+  "gt_local": 244,
+  "q_vs_gpt": 1.290909090909091,
+  "q_vs_local": 1.1090909090909091,
+  "own_gt": 244,
+  "calls": 2067
+ },
+ {
+  "id": 48,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 190,
+  "gt_gpt": 208,
+  "gt_local": 220,
+  "q_vs_gpt": 1.0947368421052632,
+  "q_vs_local": 1.1578947368421053,
+  "own_gt": 220,
+  "calls": 2067
+ },
+ {
+  "id": 49,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1615,
+  "gt_gpt": 848,
+  "gt_local": 1650,
+  "q_vs_gpt": 1.9044811320754718,
+  "q_vs_local": 1.021671826625387,
+  "own_gt": 1650,
+  "calls": 2067
+ },
+ {
+  "id": 50,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 100,
+  "gt_gpt": 8,
+  "gt_local": 83,
+  "q_vs_gpt": 12.5,
+  "q_vs_local": 1.2048192771084338,
+  "own_gt": 83,
+  "calls": 200
+ },
+ {
+  "id": 51,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 140,
+  "gt_gpt": 122,
+  "gt_local": 115,
+  "q_vs_gpt": 1.1475409836065573,
+  "q_vs_local": 1.2173913043478262,
+  "own_gt": 115,
+  "calls": 200
+ },
+ {
+  "id": 52,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 20,
+  "gt_gpt": 21,
+  "gt_local": 19,
+  "q_vs_gpt": 1.05,
+  "q_vs_local": 1.0526315789473684,
+  "own_gt": 19,
+  "calls": 200
+ },
+ {
+  "id": 53,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "spatial"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 30,
+  "gt_gpt": 29,
+  "gt_local": 35,
+  "q_vs_gpt": 1.0344827586206897,
+  "q_vs_local": 1.1666666666666667,
+  "own_gt": 35,
+  "calls": 200
+ },
+ {
+  "id": 54,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 15,
+  "gt_gpt": 6,
+  "gt_local": 16,
+  "q_vs_gpt": 2.5,
+  "q_vs_local": 1.0666666666666667,
+  "own_gt": 16,
+  "calls": 200
+ },
+ {
+  "id": 55,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 5,
+  "gt_gpt": 0,
+  "gt_local": 3,
+  "q_vs_gpt": 5.0,
+  "q_vs_local": 1.6666666666666667,
+  "own_gt": 3,
+  "calls": 200
+ },
+ {
+  "id": 56,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 57,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 7,
+  "gt_local": 5,
+  "q_vs_gpt": 7.0,
+  "q_vs_local": 5.0,
+  "own_gt": 5,
+  "calls": 200
+ },
+ {
+  "id": 58,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 1,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 59,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 3,
+  "gt_local": 2,
+  "q_vs_gpt": 3.0,
+  "q_vs_local": 2.0,
+  "own_gt": 2,
+  "calls": 200
+ },
+ {
+  "id": 60,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ },
+ {
+  "id": 61,
+  "type": "Complex Base-Table Predicate",
+  "cat": [
+   "equality"
+  ],
+  "src": "local",
+  "alg": "Extrapolation Sampling 20%",
+  "est": 1,
+  "gt_gpt": 0,
+  "gt_local": 0,
+  "q_vs_gpt": 1.0,
+  "q_vs_local": 1.0,
+  "own_gt": 0,
+  "calls": 200
+ }
+]

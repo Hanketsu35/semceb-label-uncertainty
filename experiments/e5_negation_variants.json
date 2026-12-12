@@ -1,0 +1,10 @@
+[
+ {"id": 1001, "base": 1, "kind": "contrary", "filter": "Products that are explicitly for kids based on their product description: {description_json}"},
+ {"id": 1002, "base": 2, "kind": "complement", "filter": "The product properties mention the product's dimensions: {details_json}"},
+ {"id": 1004, "base": 4, "kind": "complement", "filter": "The image {main_image_local} clearly depicts an item that can be sold in a web shop."},
+ {"id": 1007, "base": 7, "kind": "complement", "filter": "The product description says who the product is intended for: {description_json}"},
+ {"id": 1008, "base": 8, "kind": "complement", "filter": "The features mention whether refills are included: {features_json}"},
+ {"id": 1040, "base": 40, "kind": "complement", "filter": "The product description clearly says who the product is intended for. Description: {p.description_json}"},
+ {"id": 1041, "base": 41, "kind": "complement", "filter": "The product details provide a clear warranty duration or coverage period. Details: {p.details_json}"},
+ {"id": 1054, "base": 54, "kind": "complement", "filter": "The image {main_image_local} matches the product title or the product description. The product title is '{product_title}' and the description is: {description_json}"}
+]

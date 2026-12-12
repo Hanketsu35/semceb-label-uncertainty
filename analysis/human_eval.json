@@ -1,0 +1,3760 @@
+[
+ {
+  "item": 1,
+  "q": 45,
+  "kind": "control",
+  "human": "Belirsiz",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 2,
+  "q": 6,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 3,
+  "q": 41,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 4,
+  "q": 20,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 5,
+  "q": 21,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 6,
+  "q": 14,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 7,
+  "q": 15,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 8,
+  "q": 19,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 9,
+  "q": 29,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 10,
+  "q": 57,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 11,
+  "q": 19,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 12,
+  "q": 40,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 13,
+  "q": 25,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 14,
+  "q": 19,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 15,
+  "q": 40,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 16,
+  "q": 29,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 17,
+  "q": 25,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 18,
+  "q": 17,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 19,
+  "q": 13,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 20,
+  "q": 36,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 21,
+  "q": 20,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 22,
+  "q": 21,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 23,
+  "q": 9,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 24,
+  "q": 37,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 25,
+  "q": 44,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 26,
+  "q": 13,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 27,
+  "q": 22,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 28,
+  "q": 49,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 29,
+  "q": 50,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 30,
+  "q": 10,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 31,
+  "q": 34,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 32,
+  "q": 2,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 33,
+  "q": 0,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 34,
+  "q": 48,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 35,
+  "q": 44,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 36,
+  "q": 32,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 37,
+  "q": 31,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 38,
+  "q": 13,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 39,
+  "q": 38,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 40,
+  "q": 47,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 41,
+  "q": 34,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 42,
+  "q": 32,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 43,
+  "q": 5,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 44,
+  "q": 14,
+  "kind": "control",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 45,
+  "q": 39,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 46,
+  "q": 15,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 47,
+  "q": 36,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 48,
+  "q": 12,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 49,
+  "q": 26,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 50,
+  "q": 5,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 51,
+  "q": 48,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 52,
+  "q": 49,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 53,
+  "q": 46,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 54,
+  "q": 16,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 55,
+  "q": 1,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 56,
+  "q": 26,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 57,
+  "q": 8,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 58,
+  "q": 48,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 59,
+  "q": 10,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 60,
+  "q": 34,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 61,
+  "q": 17,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 62,
+  "q": 47,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 63,
+  "q": 14,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 64,
+  "q": 18,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 65,
+  "q": 18,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 66,
+  "q": 57,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 67,
+  "q": 12,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 68,
+  "q": 31,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 69,
+  "q": 36,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 70,
+  "q": 57,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 71,
+  "q": 11,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 72,
+  "q": 8,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 73,
+  "q": 35,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 74,
+  "q": 9,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 75,
+  "q": 6,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 76,
+  "q": 45,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 77,
+  "q": 23,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 78,
+  "q": 12,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 79,
+  "q": 33,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 80,
+  "q": 28,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 81,
+  "q": 50,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 82,
+  "q": 21,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 83,
+  "q": 7,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 84,
+  "q": 23,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 85,
+  "q": 17,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 86,
+  "q": 31,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 87,
+  "q": 0,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 88,
+  "q": 48,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 89,
+  "q": 2,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 90,
+  "q": 26,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 91,
+  "q": 30,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 92,
+  "q": 16,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 93,
+  "q": 5,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 94,
+  "q": 20,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 95,
+  "q": 10,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 96,
+  "q": 35,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 97,
+  "q": 28,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 98,
+  "q": 30,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 99,
+  "q": 39,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 100,
+  "q": 19,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 101,
+  "q": 23,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 102,
+  "q": 47,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 103,
+  "q": 24,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 104,
+  "q": 1,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 105,
+  "q": 18,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 106,
+  "q": 40,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 107,
+  "q": 24,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 108,
+  "q": 37,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 109,
+  "q": 49,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 110,
+  "q": 22,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 111,
+  "q": 9,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 112,
+  "q": 2,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 113,
+  "q": 1,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 114,
+  "q": 13,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 115,
+  "q": 18,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 116,
+  "q": 14,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 117,
+  "q": 58,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 118,
+  "q": 15,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 119,
+  "q": 7,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 120,
+  "q": 33,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 121,
+  "q": 57,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 122,
+  "q": 44,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 123,
+  "q": 34,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 124,
+  "q": 31,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 125,
+  "q": 31,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 126,
+  "q": 23,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 127,
+  "q": 50,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 128,
+  "q": 41,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 129,
+  "q": 39,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 130,
+  "q": 33,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 131,
+  "q": 46,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 132,
+  "q": 45,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 133,
+  "q": 15,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 134,
+  "q": 18,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 135,
+  "q": 8,
+  "kind": "control",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 136,
+  "q": 24,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 137,
+  "q": 6,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 138,
+  "q": 28,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 139,
+  "q": 49,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 140,
+  "q": 7,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 141,
+  "q": 25,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 142,
+  "q": 2,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 143,
+  "q": 35,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 144,
+  "q": 33,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 145,
+  "q": 2,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 146,
+  "q": 30,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 147,
+  "q": 0,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 148,
+  "q": 10,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 149,
+  "q": 36,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 150,
+  "q": 46,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 151,
+  "q": 40,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 152,
+  "q": 1,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 153,
+  "q": 37,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 154,
+  "q": 5,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 155,
+  "q": 35,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 156,
+  "q": 7,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 157,
+  "q": 47,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 158,
+  "q": 8,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 159,
+  "q": 26,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 160,
+  "q": 56,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 161,
+  "q": 44,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 162,
+  "q": 16,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 163,
+  "q": 25,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 164,
+  "q": 7,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": true
+ },
+ {
+  "item": 165,
+  "q": 9,
+  "kind": "control",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 166,
+  "q": 38,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 167,
+  "q": 19,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 168,
+  "q": 47,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 169,
+  "q": 12,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 170,
+  "q": 6,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 171,
+  "q": 1,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 172,
+  "q": 35,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 173,
+  "q": 17,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 174,
+  "q": 32,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 175,
+  "q": 49,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 176,
+  "q": 39,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 177,
+  "q": 30,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 178,
+  "q": 45,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 179,
+  "q": 10,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 180,
+  "q": 16,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 181,
+  "q": 26,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 182,
+  "q": 22,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 183,
+  "q": 21,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 184,
+  "q": 36,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 185,
+  "q": 22,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 186,
+  "q": 21,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 187,
+  "q": 15,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 188,
+  "q": 37,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 189,
+  "q": 23,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 190,
+  "q": 46,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 191,
+  "q": 45,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 192,
+  "q": 32,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 193,
+  "q": 20,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 194,
+  "q": 38,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 195,
+  "q": 16,
+  "kind": "control",
+  "human": "False",
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 196,
+  "q": 22,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 197,
+  "q": 6,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 198,
+  "q": 24,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 199,
+  "q": 0,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 200,
+  "q": 24,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 201,
+  "q": 17,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 202,
+  "q": 8,
+  "kind": "disagree",
+  "human": "True",
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 203,
+  "q": 38,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": true,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": true
+ },
+ {
+  "item": 204,
+  "q": 14,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 205,
+  "q": 9,
+  "kind": "disagree",
+  "human": "Belirsiz",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": false,
+  "Maj5": false
+ },
+ {
+  "item": 206,
+  "q": 32,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "GPT-B": true,
+  "GPT-C": true,
+  "4B": false,
+  "4B-run2": false,
+  "8B": false,
+  "Min3B": false,
+  "Gem4B": true,
+  "Maj5": false
+ },
+ {
+  "item": 207,
+  "q": 50,
+  "kind": "disagree",
+  "human": "False",
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "GPT-B": false,
+  "GPT-C": false,
+  "4B": true,
+  "4B-run2": true,
+  "8B": false,
+  "Min3B": true,
+  "Gem4B": true,
+  "Maj5": false
+ }
+]

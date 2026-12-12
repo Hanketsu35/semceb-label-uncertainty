@@ -1,0 +1,32 @@
+[
+ {
+  "id": 84,
+  "rel": "symmetric",
+  "true_pairs": 3561,
+  "self_true": 41,
+  "unordered_both": 1291,
+  "unordered_one_way": 938,
+  "violations": 938,
+  "violation_rate_of_positive": 0.420816509645581
+ },
+ {
+  "id": 89,
+  "rel": "symmetric",
+  "true_pairs": 102,
+  "self_true": 98,
+  "unordered_both": 1,
+  "unordered_one_way": 2,
+  "violations": 2,
+  "violation_rate_of_positive": 0.6666666666666666
+ },
+ {
+  "id": 85,
+  "rel": "strict order",
+  "true_pairs": 0,
+  "self_true": 0,
+  "unordered_both": 0,
+  "unordered_one_way": 0,
+  "violations": 0,
+  "violation_rate_of_positive": 0.0
+ }
+]

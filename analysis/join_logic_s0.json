@@ -1,0 +1,152 @@
+[
+ {
+  "id": 62,
+  "rel": "symmetric",
+  "true_pairs": 273,
+  "self_true": 100,
+  "unordered_both": 34,
+  "unordered_one_way": 105,
+  "violations": 105,
+  "violation_rate_of_positive": 0.7553956834532374
+ },
+ {
+  "id": 67,
+  "rel": "symmetric",
+  "true_pairs": 9840,
+  "self_true": 0,
+  "unordered_both": 4895,
+  "unordered_one_way": 50,
+  "violations": 50,
+  "violation_rate_of_positive": 0.010111223458038422
+ },
+ {
+  "id": 68,
+  "rel": "symmetric",
+  "true_pairs": 1951,
+  "self_true": 86,
+  "unordered_both": 482,
+  "unordered_one_way": 901,
+  "violations": 901,
+  "violation_rate_of_positive": 0.6514822848879248
+ },
+ {
+  "id": 70,
+  "rel": "symmetric",
+  "true_pairs": 73,
+  "self_true": 10,
+  "unordered_both": 8,
+  "unordered_one_way": 47,
+  "violations": 47,
+  "violation_rate_of_positive": 0.8545454545454545
+ },
+ {
+  "id": 75,
+  "rel": "symmetric",
+  "true_pairs": 2157,
+  "self_true": 98,
+  "unordered_both": 629,
+  "unordered_one_way": 801,
+  "violations": 801,
+  "violation_rate_of_positive": 0.5601398601398602
+ },
+ {
+  "id": 79,
+  "rel": "symmetric",
+  "true_pairs": 209,
+  "self_true": 97,
+  "unordered_both": 24,
+  "unordered_one_way": 64,
+  "violations": 64,
+  "violation_rate_of_positive": 0.7272727272727273
+ },
+ {
+  "id": 80,
+  "rel": "symmetric",
+  "true_pairs": 225,
+  "self_true": 91,
+  "unordered_both": 21,
+  "unordered_one_way": 92,
+  "violations": 92,
+  "violation_rate_of_positive": 0.8141592920353983
+ },
+ {
+  "id": 81,
+  "rel": "symmetric",
+  "true_pairs": 6002,
+  "self_true": 1,
+  "unordered_both": 2498,
+  "unordered_one_way": 1005,
+  "violations": 1005,
+  "violation_rate_of_positive": 0.28689694547530686
+ },
+ {
+  "id": 82,
+  "rel": "symmetric",
+  "true_pairs": 111,
+  "self_true": 67,
+  "unordered_both": 10,
+  "unordered_one_way": 24,
+  "violations": 24,
+  "violation_rate_of_positive": 0.7058823529411765
+ },
+ {
+  "id": 83,
+  "rel": "symmetric",
+  "true_pairs": 1591,
+  "self_true": 98,
+  "unordered_both": 395,
+  "unordered_one_way": 703,
+  "violations": 703,
+  "violation_rate_of_positive": 0.6402550091074681
+ },
+ {
+  "id": 84,
+  "rel": "symmetric",
+  "true_pairs": 2896,
+  "self_true": 33,
+  "unordered_both": 1124,
+  "unordered_one_way": 615,
+  "violations": 615,
+  "violation_rate_of_positive": 0.35365152386428983
+ },
+ {
+  "id": 89,
+  "rel": "symmetric",
+  "true_pairs": 17,
+  "self_true": 16,
+  "unordered_both": 0,
+  "unordered_one_way": 1,
+  "violations": 1,
+  "violation_rate_of_positive": 1.0
+ },
+ {
+  "id": 64,
+  "rel": "strict order",
+  "true_pairs": 8413,
+  "self_true": 0,
+  "unordered_both": 3464,
+  "unordered_one_way": 1485,
+  "violations": 3464,
+  "violation_rate_of_positive": 0.8234874598835136
+ },
+ {
+  "id": 69,
+  "rel": "strict order",
+  "true_pairs": 1739,
+  "self_true": 0,
+  "unordered_both": 0,
+  "unordered_one_way": 1739,
+  "violations": 0,
+  "violation_rate_of_positive": 0.0
+ },
+ {
+  "id": 85,
+  "rel": "strict order",
+  "true_pairs": 1,
+  "self_true": 0,
+  "unordered_both": 0,
+  "unordered_one_way": 1,
+  "violations": 0,
+  "violation_rate_of_positive": 0.0
+ }
+]

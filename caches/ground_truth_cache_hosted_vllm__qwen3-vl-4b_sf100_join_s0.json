@@ -1,0 +1,82 @@
+{
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two products are intended to accomplish essentially the same crafting task. The first product is: {description_json:left}. The second product is: {description_json:right}.'": {
+    "cardinality": 273,
+    "selectivity": 0.0273
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The first product primarily provides crafting materials and the second product primarily provides tools that could be used with those materials. The first product is: {description_json:left}. The second product is: {description_json:right}.'": {
+    "cardinality": 2809,
+    "selectivity": 0.2809
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The first product description is more detailed and specific than the second product description. The first product is: {description_json:left}. The second product is: {description_json:right}.'": {
+    "cardinality": 8413,
+    "selectivity": 0.8413
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two product descriptions appear to describe different products. The first product is: {description_json:left}. The second product is: {description_json:right}'": {
+    "cardinality": 9840,
+    "selectivity": 0.984
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='Both products appear to have been released in the same year. The first product is: {details_json:left}. The second product is: {details_json:right}'": {
+    "cardinality": 1951,
+    "selectivity": 0.1951
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The first product appears to be a newer version than the second product. The first product is: {details_json:left}. The second product is: {details_json:right}'": {
+    "cardinality": 1739,
+    "selectivity": 0.1739
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='Both product descriptions use similar craft-topic keywords, such as pencil, sewing, model, color, frame, blade, or organizer. The first description is: {description_json:left}. The second description is: {description_json:right}'": {
+    "cardinality": 73,
+    "selectivity": 0.0073
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two product descriptions have a similar style or topic, such as both being about art supplies, sewing tools, model kits, organizers, lights, or decorative items. The first description is: {description_json:left}. The second description is: {description_json:right}'": {
+    "cardinality": 2157,
+    "selectivity": 0.2157
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two products mention similar model or product-type language in their features, suggesting the same use. First features: {features_json:left}. Second features: {features_json:right}'": {
+    "cardinality": 209,
+    "selectivity": 0.0209
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two products have the same country of origin in their details. First details: {details_json:left}. Second details: {details_json:right}'": {
+    "cardinality": 225,
+    "selectivity": 0.0225
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The descriptions suggest the same use, but the listed dimensions or physical form are very different. First description: {description_json:left}. First details: {details_json:left}. Second description: {description_json:right}. Second details: {details_json:right}'": {
+    "cardinality": 6002,
+    "selectivity": 0.6002
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two products describe a similar color style or visual finish. First description: {description_json:left}. Second description: {description_json:right}.'": {
+    "cardinality": 111,
+    "selectivity": 0.0111
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='Both product descriptions mention the same intended user or profession, such as artist, crafter, teacher, sewer, model maker, or hobbyist. First description: {description_json:left}. Second description: {description_json:right}'": {
+    "cardinality": 1591,
+    "selectivity": 0.1591
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The two listings share a distinctive material or component keyword, such as tin, blade, brush, thread, frame, paper, or pencil. First features: {features_json:left}. First details: {details_json:left}. Second features: {features_json:right}. Second details: {details_json:right}'": {
+    "cardinality": 2896,
+    "selectivity": 0.2896
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The first product description describes the same product as the second product description, but the first product comes with fewer pieces. The first product's description is: {description_json:left}. {details_json:left}. The second product's description is: {description_json:right}. {details_json:right}.'": {
+    "cardinality": 1,
+    "selectivity": 0.0001
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The second product appears at first to be an upgrade or more complete version of the first product, but the product information suggests it lacks an important capability, material, or component that the first product has. First product: {product_title:left}. {description_json:left}. {features_json:left}. {details_json:left}. Second product: {product_title:right}. {description_json:right}. {features_json:right}. {details_json:right}.'": {
+    "cardinality": 380,
+    "selectivity": 0.038
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='The first product is a consumable or refill that is specifically designed to be used with the second product (e.g., ink for a pen, thread for a needle, powder for a marker). First product: {product_title:left}, {features_json:left}. Second product: {product_title:right}, {features_json:right}'": {
+    "cardinality": 79,
+    "selectivity": 0.0079
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='Products with extremely similar (almost word-by-word or even verbatim the same) product descriptions, but different titles. Product 1: title: {product_title:left}, description: {description_json:left}. Product 2: title: {product_title:right}, description: {description_json:right}.'": {
+    "cardinality": 17,
+    "selectivity": 0.0017
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='For this product, there exists another variant that is suitable for industrial or professional use. First product: {product_title:left}. {description_json:left}. Second product: {product_title:right}. {description_json:right}.'": {
+    "cardinality": 3,
+    "selectivity": 0.0003
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p1:amazon-reviews/products_filtered_with_embeddings, p2:amazon-reviews/products_filtered_with_embeddings' | scale_factor='100' | query='Which author sells two products that appear to target the same craft use case, but one listing is a kit or bundle while the other is a single component, refill, or accessory? Product 1: author {author:left}, title: {product_title:left}, description: {description_json:left}, features: {features_json:left}. Product 2: author {author:right}, title: {product_title:right}, description: {description_json:right}, features: {features_json:right}.'": {
+    "cardinality": 104,
+    "selectivity": 0.0104
+  }
+}

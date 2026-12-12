@@ -1,0 +1,71 @@
+[
+ {
+  "id": 26,
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 84,
+  "b": 84,
+  "flips": 12,
+  "kappa": 0.9279861198210616,
+  "qerr": 1.0
+ },
+ {
+  "id": 34,
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 942,
+  "b": 923,
+  "flips": 143,
+  "kappa": 0.9157209037512483,
+  "qerr": 1.0205850487540629
+ },
+ {
+  "id": 44,
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 107,
+  "b": 93,
+  "flips": 28,
+  "kappa": 0.84452908971782,
+  "qerr": 1.1505376344086022
+ },
+ {
+  "id": 50,
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 95,
+  "b": 80,
+  "flips": 27,
+  "kappa": 0.8310387984981225,
+  "qerr": 1.1875
+ },
+ {
+  "id": 54,
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 16,
+  "b": 15,
+  "flips": 19,
+  "kappa": 0.37745740498034,
+  "qerr": 1.0666666666666667
+ }
+]

@@ -1,0 +1,4 @@
+Read the context provided by the user and check the claim against it.
+Treat the claim as True only if the context supports it; otherwise treat it as False.
+Use the following format to provide your answer:
+Answer: <Your answer here. The answer should be either True or False>

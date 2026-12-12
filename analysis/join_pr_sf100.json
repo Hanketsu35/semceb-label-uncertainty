@@ -1,0 +1,250 @@
+[
+ {
+  "id": 65,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": false,
+  "GPT": 49,
+  "joinpr_s0": 33892,
+  "joinpr_full": null
+ },
+ {
+  "id": 66,
+  "type": "Simple Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": false,
+  "GPT": 0,
+  "joinpr_s0": 29739,
+  "joinpr_full": null
+ },
+ {
+  "id": 71,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "multi": false,
+  "GPT": 5792,
+  "joinpr_s0": 6791,
+  "joinpr_full": null
+ },
+ {
+  "id": 72,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "multi": false,
+  "GPT": 22642,
+  "joinpr_s0": 21426,
+  "joinpr_full": null
+ },
+ {
+  "id": 73,
+  "type": "Simple Join",
+  "cat": [
+   "temporal"
+  ],
+  "multi": false,
+  "GPT": 2532,
+  "joinpr_s0": 437,
+  "joinpr_full": null
+ },
+ {
+  "id": 74,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "multi": false,
+  "GPT": 17226,
+  "joinpr_s0": 35714,
+  "joinpr_full": null
+ },
+ {
+  "id": 76,
+  "type": "Simple Join",
+  "cat": [
+   "lexical"
+  ],
+  "multi": false,
+  "GPT": 104,
+  "joinpr_s0": 1,
+  "joinpr_full": null
+ },
+ {
+  "id": 77,
+  "type": "Simple Join",
+  "cat": [
+   "temporal",
+   "equality"
+  ],
+  "multi": false,
+  "GPT": 2144,
+  "joinpr_s0": 6737,
+  "joinpr_full": null
+ },
+ {
+  "id": 78,
+  "type": "Simple Join",
+  "cat": [
+   "negation"
+  ],
+  "multi": false,
+  "GPT": 3273,
+  "joinpr_s0": 4867,
+  "joinpr_full": null
+ },
+ {
+  "id": 88,
+  "type": "Complex Join",
+  "cat": [
+   "ordinal"
+  ],
+  "multi": true,
+  "GPT": 0,
+  "joinpr_s0": 2315,
+  "joinpr_full": 2101,
+  "shown": {
+   "0": [
+    "product_title:left",
+    "review_text:right"
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": true,
+  "GPT": 31,
+  "joinpr_s0": 43144,
+  "joinpr_full": 72603,
+  "shown": {
+   "0": [
+    "description_json:left",
+    "review_title:right"
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": true,
+  "GPT": 46,
+  "joinpr_s0": 3106,
+  "joinpr_full": 1900,
+  "shown": {
+   "0": [
+    "subtitle:left",
+    "review_title:right"
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": true,
+  "GPT": 205,
+  "joinpr_s0": 325,
+  "joinpr_full": 126,
+  "shown": {
+   "0": [
+    "description_json:left",
+    "review_title:right"
+   ]
+  }
+ },
+ {
+  "id": 97,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": false,
+  "GPT": 66084,
+  "joinpr_s0": 24799,
+  "joinpr_full": null
+ },
+ {
+  "id": 98,
+  "type": "Complex Join",
+  "cat": [
+   "negation"
+  ],
+  "multi": true,
+  "GPT": 9757,
+  "joinpr_s0": 9907,
+  "joinpr_full": 9426,
+  "shown": {
+   "0": [
+    "features_json:left",
+    "review_text:right"
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "type": "Complex Join",
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "multi": true,
+  "GPT": 1375,
+  "joinpr_s0": 658,
+  "joinpr_full": 478,
+  "shown": {
+   "0": [
+    "features_json:left",
+    "review_text:right"
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "type": "Complex Join",
+  "cat": [
+   "negation"
+  ],
+  "multi": true,
+  "GPT": 18763,
+  "joinpr_s0": 63179,
+  "joinpr_full": 55472,
+  "shown": {
+   "0": [
+    "features_json:left",
+    "review_text:right"
+   ]
+  }
+ },
+ {
+  "id": 101,
+  "type": "Complex Join",
+  "cat": [
+   "equality"
+  ],
+  "multi": true,
+  "GPT": 5732,
+  "joinpr_s0": 4835,
+  "joinpr_full": 5306,
+  "shown": {
+   "0": [
+    "features_json:left",
+    "review_text:right"
+   ]
+  }
+ }
+]

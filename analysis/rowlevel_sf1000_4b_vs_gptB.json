@@ -1,0 +1,817 @@
+[
+ {
+  "id": 0,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 413,
+  "b": 472,
+  "flips": 191,
+  "kappa": 0.6142411659207317,
+  "qerr": 1.1428571428571428
+ },
+ {
+  "id": 1,
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 303,
+  "b": 32,
+  "flips": 275,
+  "kappa": 0.1286659400268684,
+  "qerr": 9.46875
+ },
+ {
+  "id": 2,
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 24,
+  "b": 48,
+  "flips": 24,
+  "kappa": 0.6556473829201098,
+  "qerr": 2.0
+ },
+ {
+  "id": 3,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 7,
+  "b": 8,
+  "flips": 9,
+  "kappa": 0.3954862976894188,
+  "qerr": 1.1428571428571428
+ },
+ {
+  "id": 4,
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 5,
+  "b": 22,
+  "flips": 25,
+  "kappa": 0.06646751306945102,
+  "qerr": 4.4
+ },
+ {
+  "id": 5,
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 35,
+  "b": 34,
+  "flips": 5,
+  "kappa": 0.9249474632242569,
+  "qerr": 1.0294117647058822
+ },
+ {
+  "id": 6,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 98,
+  "b": 138,
+  "flips": 64,
+  "kappa": 0.7257725085944836,
+  "qerr": 1.4081632653061225
+ },
+ {
+  "id": 7,
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 138,
+  "b": 164,
+  "flips": 168,
+  "kappa": 0.34563130998379665,
+  "qerr": 1.1884057971014492
+ },
+ {
+  "id": 8,
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 809,
+  "b": 984,
+  "flips": 193,
+  "kappa": 0.03926566046752476,
+  "qerr": 1.2163164400494437
+ },
+ {
+  "id": 9,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 360,
+  "b": 50,
+  "flips": 322,
+  "kappa": 0.13903743315508033,
+  "qerr": 7.2
+ },
+ {
+  "id": 10,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 7,
+  "b": 52,
+  "flips": 47,
+  "kappa": 0.19343767160900519,
+  "qerr": 7.428571428571429
+ },
+ {
+  "id": 11,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 10,
+  "b": 11,
+  "flips": 1,
+  "kappa": 0.9518768046198265,
+  "qerr": 1.1
+ },
+ {
+  "id": 12,
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 898,
+  "b": 1000,
+  "flips": 102,
+  "kappa": 0.0,
+  "qerr": 1.1135857461024499
+ },
+ {
+  "id": 13,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 760,
+  "b": 673,
+  "flips": 141,
+  "kappa": 0.6561311091600819,
+  "qerr": 1.1292719167904903
+ },
+ {
+  "id": 14,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 82,
+  "b": 68,
+  "flips": 34,
+  "kappa": 0.7551279096566026,
+  "qerr": 1.2058823529411764
+ },
+ {
+  "id": 15,
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 62,
+  "b": 85,
+  "flips": 45,
+  "kappa": 0.6702330353217058,
+  "qerr": 1.3709677419354838
+ },
+ {
+  "id": 16,
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 161,
+  "b": 157,
+  "flips": 132,
+  "kappa": 0.5064424220216419,
+  "qerr": 1.0254777070063694
+ },
+ {
+  "id": 17,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 25,
+  "b": 40,
+  "flips": 35,
+  "kappa": 0.4444444444444444,
+  "qerr": 1.6
+ },
+ {
+  "id": 18,
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 15,
+  "b": 7,
+  "flips": 12,
+  "kappa": 0.4540412044373703,
+  "qerr": 2.142857142857143
+ },
+ {
+  "id": 19,
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 10,
+  "b": 4,
+  "flips": 8,
+  "kappa": 0.4282553073785309,
+  "qerr": 2.5
+ },
+ {
+  "id": 20,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 8,
+  "b": 10,
+  "flips": 6,
+  "kappa": 0.6663797277667242,
+  "qerr": 1.25
+ },
+ {
+  "id": 21,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 30,
+  "b": 25,
+  "flips": 13,
+  "kappa": 0.7630109802884003,
+  "qerr": 1.2
+ },
+ {
+  "id": 22,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 73,
+  "b": 82,
+  "flips": 39,
+  "kappa": 0.7464925063822658,
+  "qerr": 1.1232876712328768
+ },
+ {
+  "id": 23,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 66,
+  "b": 77,
+  "flips": 49,
+  "kappa": 0.654969780090627,
+  "qerr": 1.1666666666666667
+ },
+ {
+  "id": 24,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 155,
+  "b": 231,
+  "flips": 146,
+  "kappa": 0.6148479975495854,
+  "qerr": 1.4903225806451612
+ },
+ {
+  "id": 25,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 285,
+  "b": 153,
+  "flips": 164,
+  "kappa": 0.6182154827548935,
+  "qerr": 1.8627450980392157
+ },
+ {
+  "id": 26,
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 59,
+  "b": 18,
+  "flips": 57,
+  "kappa": 0.25775919745083725,
+  "qerr": 3.2777777777777777
+ },
+ {
+  "id": 27,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 0,
+  "b": 0,
+  "flips": 0,
+  "kappa": 1.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 28,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 11,
+  "b": 10,
+  "flips": 3,
+  "kappa": 0.8556304138594795,
+  "qerr": 1.1
+ },
+ {
+  "id": 29,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 4,
+  "b": 7,
+  "flips": 5,
+  "kappa": 0.5431286549707579,
+  "qerr": 1.75
+ },
+ {
+  "id": 30,
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 614,
+  "b": 1397,
+  "flips": 1205,
+  "kappa": 0.34688668849117027,
+  "qerr": 2.275244299674267
+ },
+ {
+  "id": 31,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 138,
+  "b": 603,
+  "flips": 489,
+  "kappa": 0.32542108999871594,
+  "qerr": 4.369565217391305
+ },
+ {
+  "id": 32,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 257,
+  "b": 307,
+  "flips": 278,
+  "kappa": 0.49337717165255135,
+  "qerr": 1.1945525291828794
+ },
+ {
+  "id": 33,
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 1099,
+  "b": 376,
+  "flips": 741,
+  "kappa": 0.4688301728496211,
+  "qerr": 2.922872340425532
+ },
+ {
+  "id": 34,
+  "cat": [
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 322,
+  "b": 240,
+  "flips": 446,
+  "kappa": 0.18471057058108917,
+  "qerr": 1.3416666666666666
+ },
+ {
+  "id": 35,
+  "cat": [
+   "equality"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 2535,
+  "b": 782,
+  "flips": 2021,
+  "kappa": 0.31103306768551897,
+  "qerr": 3.241687979539642
+ },
+ {
+  "id": 36,
+  "cat": [
+   "temporal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 105,
+  "b": 124,
+  "flips": 19,
+  "kappa": 0.9063854946787543,
+  "qerr": 1.180952380952381
+ },
+ {
+  "id": 37,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 829,
+  "b": 815,
+  "flips": 96,
+  "kappa": 0.6720527448502035,
+  "qerr": 1.0171779141104293
+ },
+ {
+  "id": 38,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 216,
+  "b": 165,
+  "flips": 175,
+  "kappa": 0.43497352447371807,
+  "qerr": 1.309090909090909
+ },
+ {
+  "id": 39,
+  "cat": [
+   "lexical"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 181,
+  "b": 838,
+  "flips": 657,
+  "kappa": 0.08194577192011675,
+  "qerr": 4.629834254143646
+ },
+ {
+  "id": 40,
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 266,
+  "b": 69,
+  "flips": 263,
+  "kappa": 0.11831359875558174,
+  "qerr": 3.8550724637681157
+ },
+ {
+  "id": 41,
+  "cat": [
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 992,
+  "b": 994,
+  "flips": 2,
+  "kappa": 0.856156501726121,
+  "qerr": 1.002016129032258
+ },
+ {
+  "id": 42,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 240,
+  "b": 76,
+  "flips": 174,
+  "kappa": 0.3775042930738404,
+  "qerr": 3.1578947368421053
+ },
+ {
+  "id": 43,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 533,
+  "b": 538,
+  "flips": 149,
+  "kappa": 0.70049769644537,
+  "qerr": 1.0093808630393997
+ },
+ {
+  "id": 44,
+  "cat": [
+   "equality",
+   "negation",
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 99,
+  "b": 96,
+  "flips": 139,
+  "kappa": 0.21019137233510624,
+  "qerr": 1.03125
+ },
+ {
+  "id": 45,
+  "cat": [
+   "equality",
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 146,
+  "b": 9,
+  "flips": 143,
+  "kappa": 0.06150736355760861,
+  "qerr": 16.22222222222222
+ },
+ {
+  "id": 46,
+  "cat": [
+   "ordinal"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 116,
+  "b": 144,
+  "flips": 40,
+  "kappa": 0.8234712611213103,
+  "qerr": 1.2413793103448276
+ },
+ {
+  "id": 47,
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 244,
+  "b": 247,
+  "flips": 73,
+  "kappa": 0.8477063449785216,
+  "qerr": 1.0122950819672132
+ },
+ {
+  "id": 48,
+  "cat": [
+   "temporal"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 217,
+  "b": 216,
+  "flips": 145,
+  "kappa": 0.6579619661786165,
+  "qerr": 1.0046296296296295
+ },
+ {
+  "id": 49,
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "reviews",
+  "n": 10335,
+  "a": 1637,
+  "b": 859,
+  "flips": 852,
+  "kappa": 0.6168857065112923,
+  "qerr": 1.9057043073341093
+ },
+ {
+  "id": 50,
+  "cat": [
+   "temporal",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 83,
+  "b": 7,
+  "flips": 76,
+  "kappa": 0.14451023210788091,
+  "qerr": 11.857142857142858
+ },
+ {
+  "id": 51,
+  "cat": [
+   "spatial"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 115,
+  "b": 117,
+  "flips": 106,
+  "kappa": 0.48315373738358774,
+  "qerr": 1.017391304347826
+ },
+ {
+  "id": 52,
+  "cat": [
+   "spatial"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 19,
+  "b": 23,
+  "flips": 14,
+  "kappa": 0.6595827457083107,
+  "qerr": 1.2105263157894737
+ },
+ {
+  "id": 53,
+  "cat": [
+   "spatial"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 35,
+  "b": 26,
+  "flips": 37,
+  "kappa": 0.37478877999324167,
+  "qerr": 1.3461538461538463
+ },
+ {
+  "id": 54,
+  "cat": [
+   "equality",
+   "negation"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 16,
+  "b": 9,
+  "flips": 19,
+  "kappa": 0.2311427646487516,
+  "qerr": 1.7777777777777777
+ },
+ {
+  "id": 55,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 3,
+  "b": 0,
+  "flips": 3,
+  "kappa": 0.0,
+  "qerr": 3.0
+ },
+ {
+  "id": 56,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 0,
+  "b": 0,
+  "flips": 0,
+  "kappa": 1.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 57,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 5,
+  "b": 8,
+  "flips": 5,
+  "kappa": 0.6130030959752298,
+  "qerr": 1.6
+ },
+ {
+  "id": 58,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 0,
+  "b": 1,
+  "flips": 1,
+  "kappa": 0.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 59,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 2,
+  "b": 2,
+  "flips": 2,
+  "kappa": 0.49899799599198297,
+  "qerr": 1.0
+ },
+ {
+  "id": 60,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 0,
+  "b": 0,
+  "flips": 0,
+  "kappa": 1.0,
+  "qerr": 1.0
+ },
+ {
+  "id": 61,
+  "cat": [
+   "equality"
+  ],
+  "table": "products",
+  "n": 1000,
+  "a": 0,
+  "b": 0,
+  "flips": 0,
+  "kappa": 1.0,
+  "qerr": 1.0
+ }
+]

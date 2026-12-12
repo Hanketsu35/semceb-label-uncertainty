@@ -1,0 +1,2339 @@
+[
+ {
+  "item_id": 1,
+  "query_id": 45,
+  "row_key": [
+   "B005IW0KXC"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 2,
+  "query_id": 6,
+  "row_key": [
+   "B00BBQCNDO",
+   "AG3OIRXZL3MKONIVGHA3UIDY5WTA",
+   "B00BBQCNDO",
+   "1480746161000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 3,
+  "query_id": 41,
+  "row_key": [
+   "B073G15MHJ"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 4,
+  "query_id": 20,
+  "row_key": [
+   "B009GZUPFA",
+   "AEPNGKA4M3SVR4R5Z5HYNGW3YJCA",
+   "B009GZUPFA",
+   "1503885813837"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 5,
+  "query_id": 21,
+  "row_key": [
+   "B00NTMC49G",
+   "AGW6EEG2U3DA2YJC5ZB7TCVMUTJA",
+   "B00NTMC49G",
+   "1623446796294"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 6,
+  "query_id": 14,
+  "row_key": [
+   "B0BW4KKLB1"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 7,
+  "query_id": 15,
+  "row_key": [
+   "B08BXQYY5J"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 8,
+  "query_id": 19,
+  "row_key": [
+   "B071SDTLBZ",
+   "AG3MVO4RX6IR2F2XUEDTGWS564AQ",
+   "B071SDTLBZ",
+   "1599775450416"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 9,
+  "query_id": 29,
+  "row_key": [
+   "B073G15MHJ"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 10,
+  "query_id": 57,
+  "row_key": [
+   "B0044D3R5Y"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 11,
+  "query_id": 19,
+  "row_key": [
+   "B00IF791P0",
+   "AFGJPAYSS5SVOB6ORGBCP4RWULKQ",
+   "B00IF791P0",
+   "1428341507000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 12,
+  "query_id": 40,
+  "row_key": [
+   "B0BGXWNV7S"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 13,
+  "query_id": 25,
+  "row_key": [
+   "B000YQEVYQ",
+   "AFL4XCNJOVG7NOVUUFTG3LNPSU3Q",
+   "B000YQEVYQ",
+   "1551987274762"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 14,
+  "query_id": 19,
+  "row_key": [
+   "B000S5W6ZO",
+   "AFZKOOTFFT257WST76MKHF3R7ZKA",
+   "B000S5W6ZO",
+   "1339289848000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 15,
+  "query_id": 40,
+  "row_key": [
+   "B004W8OLJC"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 16,
+  "query_id": 29,
+  "row_key": [
+   "B005Z3VFA6"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 17,
+  "query_id": 25,
+  "row_key": [
+   "B0079MKIH2",
+   "AEQ4BCIGVRURGA44DXWDJQW4O5CQ",
+   "B0079MKIH2",
+   "1493064032000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 18,
+  "query_id": 17,
+  "row_key": [
+   "B01F8S1598"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 19,
+  "query_id": 13,
+  "row_key": [
+   "B0010XDW0Q"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 20,
+  "query_id": 36,
+  "row_key": [
+   "B007TSYNG8"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 21,
+  "query_id": 20,
+  "row_key": [
+   "B00480OU9A",
+   "AE5QC63LE5V4RJ2BE2QBY5RVSWQA",
+   "B00480OU9A",
+   "1403803048000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 22,
+  "query_id": 21,
+  "row_key": [
+   "B00HP10SRC",
+   "AG4O6APAMIAFEUON34WIRNEIPRLQ",
+   "B00HP10SRC",
+   "1442972270000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 23,
+  "query_id": 9,
+  "row_key": [
+   "B06XGVPV4D"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 24,
+  "query_id": 37,
+  "row_key": [
+   "B01EBHJGQ6"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 25,
+  "query_id": 44,
+  "row_key": [
+   "B07S2F45RN"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 26,
+  "query_id": 13,
+  "row_key": [
+   "B079M5JN5Y"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 27,
+  "query_id": 22,
+  "row_key": [
+   "B00HQP2YK6",
+   "AEKQQKP5WN7U5YDIHQWD5BGBXY2A",
+   "B00HQP2YK6",
+   "1523850573919"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 28,
+  "query_id": 49,
+  "row_key": [
+   "B07D7HRRGQ",
+   "AFM3XXCVZEX5OPVN7LLFWX6S3GYA",
+   "B07D7HRRGQ",
+   "1559296271535"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 29,
+  "query_id": 50,
+  "row_key": [
+   "B08CFKPQKX"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 30,
+  "query_id": 10,
+  "row_key": [
+   "B0743KVKLJ"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 31,
+  "query_id": 34,
+  "row_key": [
+   "B008PCO9D4",
+   "AGK2G3F7MRXEOD7SN7EWLK7HQ3TQ",
+   "B008PCO9D4",
+   "1462392886000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 32,
+  "query_id": 2,
+  "row_key": [
+   "B07QY8QLM5"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 33,
+  "query_id": 0,
+  "row_key": [
+   "B09FXTGSP3"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 34,
+  "query_id": 48,
+  "row_key": [
+   "B003MXFQ3S",
+   "AG4RECLHEKF77P2BCR6FDXJ5X4UQ",
+   "B003MXFQ3S",
+   "1459613756000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 35,
+  "query_id": 44,
+  "row_key": [
+   "B07G7H1476"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 36,
+  "query_id": 32,
+  "row_key": [
+   "B07T3GC3T3",
+   "AE6IJQJXYQZ2P5EDQKBON63ZNKZA",
+   "B07T3GC3T3",
+   "1576104157274"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 37,
+  "query_id": 31,
+  "row_key": [
+   "B01N9IFD3K",
+   "AG32IHX4MV5FJYCJFFSVRAJATFTA",
+   "B01N9IFD3K",
+   "1616639388639"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 38,
+  "query_id": 13,
+  "row_key": [
+   "B001AU5VHG"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 39,
+  "query_id": 38,
+  "row_key": [
+   "B07S2F45RN"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 40,
+  "query_id": 47,
+  "row_key": [
+   "B08DFNK5KL",
+   "AHQHNP5CGBOMFQLQYDKPFK5W6IXA",
+   "B08DFNK5KL",
+   "1599018609770"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 41,
+  "query_id": 34,
+  "row_key": [
+   "B00263ZQWG",
+   "AF7OOWKJIVDFTZOF2U2LW3HHSQZA",
+   "B00263ZQWG",
+   "1624282124110"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 42,
+  "query_id": 32,
+  "row_key": [
+   "B00916Y4YM",
+   "AE5AINKBNKBAVRSQX54WWRVK2QJQ",
+   "B00916Y4YM",
+   "1369860752000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 43,
+  "query_id": 5,
+  "row_key": [
+   "B08DFNK5KL"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 44,
+  "query_id": 14,
+  "row_key": [
+   "B09ZQV4N9L"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 45,
+  "query_id": 39,
+  "row_key": [
+   "B00USBS83W"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 46,
+  "query_id": 15,
+  "row_key": [
+   "B08NGCHLGS"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 47,
+  "query_id": 36,
+  "row_key": [
+   "B002Y2NYJG"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 48,
+  "query_id": 12,
+  "row_key": [
+   "B005IW0KXC"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 49,
+  "query_id": 26,
+  "row_key": [
+   "B07RQ6XLJF",
+   "AEG4QFIJ4LXQIBWC56I5DYY2RKTA",
+   "B07RQ6XLJF",
+   "1644242010874"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 50,
+  "query_id": 5,
+  "row_key": [
+   "B06WVBJ775"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 51,
+  "query_id": 48,
+  "row_key": [
+   "B0083VUM42",
+   "AFLSIXXMUEC4QC52V6NIFJAL7JDQ",
+   "B0083VUM42",
+   "1599767674050"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 52,
+  "query_id": 49,
+  "row_key": [
+   "B07CJS4C2S",
+   "AFCL73OUTXYE5DZNCL35LLXBVECA",
+   "B07CJS4C2S",
+   "1581900385115"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 53,
+  "query_id": 46,
+  "row_key": [
+   "B016MZSTZY"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 54,
+  "query_id": 16,
+  "row_key": [
+   "B01LH4OGWU"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 55,
+  "query_id": 1,
+  "row_key": [
+   "B08M5GLYBP"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 56,
+  "query_id": 26,
+  "row_key": [
+   "B00ET2H57Q",
+   "AH6BCTVBOUEKZSKDURMD5PQ4UNMA",
+   "B00ET2H57Q",
+   "1679110339231"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 57,
+  "query_id": 8,
+  "row_key": [
+   "B06XJWQ73V"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 58,
+  "query_id": 48,
+  "row_key": [
+   "B07XL5WDHP",
+   "AGYRNJPJEZTQPXXBTPDUEOJAAJSA",
+   "B07XL5WDHP",
+   "1605817508592"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 59,
+  "query_id": 10,
+  "row_key": [
+   "B07BQC2WY2"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 60,
+  "query_id": 34,
+  "row_key": [
+   "B071YWCBPC",
+   "AE37QJBU7KD62P67GVWFKOJEVDAA",
+   "B071YWCBPC",
+   "1514245464520"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 61,
+  "query_id": 17,
+  "row_key": [
+   "B00NTMC49G"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 62,
+  "query_id": 47,
+  "row_key": [
+   "B073CDMBLZ",
+   "AHMF3UI5P3YIOAYE4TQNCO4Q46FQ",
+   "B073CDMBLZ",
+   "1623088322276"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 63,
+  "query_id": 14,
+  "row_key": [
+   "B078W6N311"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 64,
+  "query_id": 18,
+  "row_key": [
+   "B08LHBXSJ1",
+   "AGJYAZXS4OTEDBRPBN32FDL2QP7A",
+   "B08LHBXSJ1",
+   "1675820874321"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 65,
+  "query_id": 18,
+  "row_key": [
+   "B09PV3KNBB",
+   "AHU4SMCHHSA45H34QG6IH2TCVABQ",
+   "B09PV3KNBB",
+   "1656357995526"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 66,
+  "query_id": 57,
+  "row_key": [
+   "B01M5JN9NP"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 67,
+  "query_id": 12,
+  "row_key": [
+   "B07TY2VSPS"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 68,
+  "query_id": 31,
+  "row_key": [
+   "B00XHBT0GY",
+   "AHUY27UXACX3WMYCKCSOFXGIKODA",
+   "B00XHBT0GY",
+   "1508378107559"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 69,
+  "query_id": 36,
+  "row_key": [
+   "B001POEWV8"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 70,
+  "query_id": 57,
+  "row_key": [
+   "B0006MZOK8"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 71,
+  "query_id": 11,
+  "row_key": [
+   "B085ZVPDKL"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 72,
+  "query_id": 8,
+  "row_key": [
+   "B08P19JJB4"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 73,
+  "query_id": 35,
+  "row_key": [
+   "B08S6ZKK7V",
+   "AHF3UKI6YB2ZRFDPS2OD23WW2BHA",
+   "B08S6ZKK7V",
+   "1631880458911"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 74,
+  "query_id": 9,
+  "row_key": [
+   "B081MPG28B"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 75,
+  "query_id": 6,
+  "row_key": [
+   "B000YQEVYQ",
+   "AH5PC2P7NDTTOGRA2A5YIA7XOAVA",
+   "B000YQEVYQ",
+   "1584526664034"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 76,
+  "query_id": 45,
+  "row_key": [
+   "B07B2S9F3D"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 77,
+  "query_id": 23,
+  "row_key": [
+   "B016MZSTZY",
+   "AEDVDMHMTIJALLQ5MII3JE3JOD6Q",
+   "B016MZSTZY",
+   "1564331825452"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 78,
+  "query_id": 12,
+  "row_key": [
+   "1937193675"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 79,
+  "query_id": 33,
+  "row_key": [
+   "B001DECR08",
+   "AHNVRH4MZ2XAZHSNRPU7ZGABPBVQ",
+   "B001DECR08",
+   "1477419699000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 80,
+  "query_id": 28,
+  "row_key": [
+   "B0844H352V"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 81,
+  "query_id": 50,
+  "row_key": [
+   "B00P1P5IJW"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 82,
+  "query_id": 21,
+  "row_key": [
+   "B0757LK8T5",
+   "AGMECX6AXXHWRNMPMCT3Z2DCJEXQ",
+   "B0757LK8T5",
+   "1520188438506"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 83,
+  "query_id": 7,
+  "row_key": [
+   "B091SPW9FV"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 84,
+  "query_id": 23,
+  "row_key": [
+   "B088P3YTBY",
+   "AFYINW43HNDAGWPYOOG6TGOEOBTQ",
+   "B088P3YTBY",
+   "1595782130621"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 85,
+  "query_id": 17,
+  "row_key": [
+   "B07PJ4ZV9Q"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 86,
+  "query_id": 31,
+  "row_key": [
+   "B00UY14ZLA",
+   "AHSUM6ESBUSJDE7HWQ23WKBUUOMA",
+   "B00UY14ZLA",
+   "1529946736172"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 87,
+  "query_id": 0,
+  "row_key": [
+   "B00OJNKHGQ"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 88,
+  "query_id": 48,
+  "row_key": [
+   "B071FSZPC9",
+   "AEUTIHF27YXBCLN5FHHRKK2KWK7A",
+   "B071FSZPC9",
+   "1569720702869"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 89,
+  "query_id": 2,
+  "row_key": [
+   "B0757LK8T5"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 90,
+  "query_id": 26,
+  "row_key": [
+   "B004UHYV5O",
+   "AFPTWEQSU6HSHOI6E24HH5HOJZWQ",
+   "B004UHYV5O",
+   "1378101092000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 91,
+  "query_id": 30,
+  "row_key": [
+   "B08SQGXPH7",
+   "AGNCUVZEN5RDWZDGYACF7YSAVD6A",
+   "B08SQGXPH7",
+   "1637170384875"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 92,
+  "query_id": 16,
+  "row_key": [
+   "B083GSKR5B"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 93,
+  "query_id": 5,
+  "row_key": [
+   "B083GSKR5B"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 94,
+  "query_id": 20,
+  "row_key": [
+   "B01MYU8Y4Y",
+   "AGWTDJRSGREQALESEUMVG5XMSF6A",
+   "B01MYU8Y4Y",
+   "1585939182973"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 95,
+  "query_id": 10,
+  "row_key": [
+   "B000AIDBGC"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 96,
+  "query_id": 35,
+  "row_key": [
+   "B06XYB2CMF",
+   "AEJSZATULSQIVTOJKWTXWY7QOZEA",
+   "B06XYB2CMF",
+   "1533448901132"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 97,
+  "query_id": 28,
+  "row_key": [
+   "B01KHV2LQM"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 98,
+  "query_id": 30,
+  "row_key": [
+   "B000YQEVYQ",
+   "AHEYXZX2CAB7AVIX7GFFKSVMMOEQ",
+   "B000YQEVYQ",
+   "1564975265806"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 99,
+  "query_id": 39,
+  "row_key": [
+   "B00K58UE6W"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 100,
+  "query_id": 19,
+  "row_key": [
+   "B06XGVPV4D",
+   "AF74MURRSXNF2J2T2NWY57UQQEZQ",
+   "B06XGVPV4D",
+   "1629351338538"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 101,
+  "query_id": 23,
+  "row_key": [
+   "B085HDH18N",
+   "AENAAZQKCU4QSAVUJZBJOCUZB3KQ",
+   "B085HDH18N",
+   "1586406339685"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 102,
+  "query_id": 47,
+  "row_key": [
+   "B004BOXIPA",
+   "AEL376JBWUZEIWQLVBHDNBBTSQKQ",
+   "B004BOXIPA",
+   "1456866296000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 103,
+  "query_id": 24,
+  "row_key": [
+   "B000YQEVYQ",
+   "AHNPYXBDM4ALN2PPO3OYJBRMASTA",
+   "B000YQEVYQ",
+   "1505511556475"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 104,
+  "query_id": 1,
+  "row_key": [
+   "B003W0QHA2"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 105,
+  "query_id": 18,
+  "row_key": [
+   "B007G6M8GA",
+   "AEV3AZ3QTSK3PKUNPO2CXXBJ32KQ",
+   "B007G6M8GA",
+   "1440559404000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 106,
+  "query_id": 40,
+  "row_key": [
+   "B001F8U8H6"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 107,
+  "query_id": 24,
+  "row_key": [
+   "B07PPRG7HN",
+   "AHL2OHAP4IKOBH2EIYPVYF2FWDTA",
+   "B07PPRG7HN",
+   "1567758350066"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 108,
+  "query_id": 37,
+  "row_key": [
+   "B00F5NBWPE"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 109,
+  "query_id": 49,
+  "row_key": [
+   "B07FFB647Q",
+   "AEFPLQBAT2QL36CCBYRUBSVNHDYQ",
+   "B07FFB647Q",
+   "1655206197942"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 110,
+  "query_id": 22,
+  "row_key": [
+   "B00PS9X3ZW",
+   "AEXROSXNJXN7F3RPVDXIY463ASAQ",
+   "B00PS9X3ZW",
+   "1606574503193"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 111,
+  "query_id": 9,
+  "row_key": [
+   "B07TVVQ6PD"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 112,
+  "query_id": 2,
+  "row_key": [
+   "B07TX6W3P3"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 113,
+  "query_id": 1,
+  "row_key": [
+   "B099N9NT6G"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 114,
+  "query_id": 13,
+  "row_key": [
+   "B0BFW3YZDS"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 115,
+  "query_id": 18,
+  "row_key": [
+   "B00AAMOUD6",
+   "AEUGT3AZQMJASOCFZ5KSMQPHKVLA",
+   "B00AAMOUD6",
+   "1409924825000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 116,
+  "query_id": 14,
+  "row_key": [
+   "B00KMVJF9E"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 117,
+  "query_id": 58,
+  "row_key": [
+   "B076D6JXRC"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 118,
+  "query_id": 15,
+  "row_key": [
+   "B00J24SES0"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 119,
+  "query_id": 7,
+  "row_key": [
+   "B091DDZQL5"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 120,
+  "query_id": 33,
+  "row_key": [
+   "B073CDMBLZ",
+   "AGZ2GNAJDO6OY6F3GHEXK4DKVQSA",
+   "B073CDMBLZ",
+   "1578256998133"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 121,
+  "query_id": 57,
+  "row_key": [
+   "B00CBK6GTG"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 122,
+  "query_id": 44,
+  "row_key": [
+   "B0844H352V"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 123,
+  "query_id": 34,
+  "row_key": [
+   "B0936FNGWG",
+   "AF26GCYQWM255FQ6Q3U6TDPYBFSQ",
+   "B0936FNGWG",
+   "1629317696758"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 124,
+  "query_id": 31,
+  "row_key": [
+   "B009GZUPFA",
+   "AFECO6NWML24ZLQKEFKXOY6GNOMQ",
+   "B009GZUPFA",
+   "1439251677000"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 125,
+  "query_id": 31,
+  "row_key": [
+   "B015TXKQW4",
+   "AE2J7PR24Q2S6Z5NS5E7C5MBLD7A",
+   "B015TXKQW4",
+   "1594503170201"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 126,
+  "query_id": 23,
+  "row_key": [
+   "B07QS61B47",
+   "AHDZVYWTVIGMVADKOTQPGKRFGXAQ",
+   "B07QS61B47",
+   "1577930156969"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 127,
+  "query_id": 50,
+  "row_key": [
+   "B001DKHI74"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 128,
+  "query_id": 41,
+  "row_key": [
+   "B0BTH2H5XN"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 129,
+  "query_id": 39,
+  "row_key": [
+   "B07QMVCR1D"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 130,
+  "query_id": 33,
+  "row_key": [
+   "B002PNLL94",
+   "AHK22RUTPDKFZIFHCLL3NL765XCA",
+   "B002PNLL94",
+   "1614983188579"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 131,
+  "query_id": 46,
+  "row_key": [
+   "B09WRWBMWL"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 132,
+  "query_id": 45,
+  "row_key": [
+   "B07G1BFH6Z"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 133,
+  "query_id": 15,
+  "row_key": [
+   "B07XGQ2HD5"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 134,
+  "query_id": 18,
+  "row_key": [
+   "B00N33RB9Y",
+   "AH3AHNLW253XS3XJM2CJEP7IPA2A",
+   "B00N33RB9Y",
+   "1419102576000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 135,
+  "query_id": 8,
+  "row_key": [
+   "B0B9GK1QLM"
+  ],
+  "local": true,
+  "gpt": true,
+  "kind": "control"
+ },
+ {
+  "item_id": 136,
+  "query_id": 24,
+  "row_key": [
+   "B00M0E1MEC",
+   "AG4ALEKOYMSNCABGSZIKXNL2P4QQ",
+   "B00M0E1MEC",
+   "1448485823000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 137,
+  "query_id": 6,
+  "row_key": [
+   "B000AIDBGC",
+   "AHO64Q3TVYRCJSKJZF2KH4NLAB2Q",
+   "B000AIDBGC",
+   "1470177970000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 138,
+  "query_id": 28,
+  "row_key": [
+   "B00355EXOG"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 139,
+  "query_id": 49,
+  "row_key": [
+   "B0871TQL1M",
+   "AG66ICPJNBNGU3RAC5RTR6K6DEBA",
+   "B0871TQL1M",
+   "1595891860476"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 140,
+  "query_id": 7,
+  "row_key": [
+   "B07B2S9F3D"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 141,
+  "query_id": 25,
+  "row_key": [
+   "B076NL7X5M",
+   "AFPTQ6VWQWU4BCOEGLF5X7XHN4YA",
+   "B076NL7X5M",
+   "1523490192065"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 142,
+  "query_id": 2,
+  "row_key": [
+   "B07KXDJF99"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 143,
+  "query_id": 35,
+  "row_key": [
+   "B00916Y4YM",
+   "AGOLBJHKONKKLAGDXTJLBDI5FHKA",
+   "B00916Y4YM",
+   "1377470158000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 144,
+  "query_id": 33,
+  "row_key": [
+   "B00JR233QU",
+   "AEW7ZH6IYCN6Z7M6WY34QTPRE5SQ",
+   "B00JR233QU",
+   "1573003830061"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 145,
+  "query_id": 2,
+  "row_key": [
+   "B088BK8PBY"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 146,
+  "query_id": 30,
+  "row_key": [
+   "B074B9ZJLP",
+   "AGQUR6XM54ZR7ORLSYILZ7MQT76Q",
+   "B074B9ZJLP",
+   "1519575684756"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 147,
+  "query_id": 0,
+  "row_key": [
+   "B0BMV6HW6N"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 148,
+  "query_id": 10,
+  "row_key": [
+   "B0B2N19PCD"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 149,
+  "query_id": 36,
+  "row_key": [
+   "B08JCR33PF"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 150,
+  "query_id": 46,
+  "row_key": [
+   "B093T1DG6Q"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 151,
+  "query_id": 40,
+  "row_key": [
+   "B07FTLYBGK"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 152,
+  "query_id": 1,
+  "row_key": [
+   "B004M590QY"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 153,
+  "query_id": 37,
+  "row_key": [
+   "B08MCYRPB9"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 154,
+  "query_id": 5,
+  "row_key": [
+   "B07RK1M95Q"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 155,
+  "query_id": 35,
+  "row_key": [
+   "B007TSYNG8",
+   "AG6YT42G3QJEVHJKCV4GL7RZNZNQ",
+   "B007TSYNG8",
+   "1392751003000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 156,
+  "query_id": 7,
+  "row_key": [
+   "B0BCKLMH6B"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 157,
+  "query_id": 47,
+  "row_key": [
+   "B074T7KTHQ",
+   "AFQXQKSSVDSSW6Y4XMMG6AWFDD4A",
+   "B074T7KTHQ",
+   "1562785508586"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 158,
+  "query_id": 8,
+  "row_key": [
+   "B09XQFZMGY"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 159,
+  "query_id": 26,
+  "row_key": [
+   "B016MZSTZY",
+   "AHWT2VXMOCWZ4Q3XL4ZW72LISJJA",
+   "B016MZSTZY",
+   "1513652969137"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 160,
+  "query_id": 56,
+  "row_key": [
+   "B088GX9WQX"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 161,
+  "query_id": 44,
+  "row_key": [
+   "B007IKPII4"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 162,
+  "query_id": 16,
+  "row_key": [
+   "B072WRWBFP"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 163,
+  "query_id": 25,
+  "row_key": [
+   "B0079MKIH2",
+   "AEX6Q4DOGDEBL6ZA7FAHHDSYE7BA",
+   "B0079MKIH2",
+   "1378534896000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 164,
+  "query_id": 7,
+  "row_key": [
+   "B00OJNKHGQ"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 165,
+  "query_id": 9,
+  "row_key": [
+   "B004DGISDI"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 166,
+  "query_id": 38,
+  "row_key": [
+   "B004RM2HYY"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 167,
+  "query_id": 19,
+  "row_key": [
+   "B008IRLX3U",
+   "AFLSK7IAOQMEYCKNVOQSWHQHME4A",
+   "B008IRLX3U",
+   "1404262221000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 168,
+  "query_id": 47,
+  "row_key": [
+   "B007G6M8GA",
+   "AHXBLL7GMDT337B7ETKR4RDFSILQ",
+   "B007G6M8GA",
+   "1552684968222"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 169,
+  "query_id": 12,
+  "row_key": [
+   "B09VW4VYBK"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 170,
+  "query_id": 6,
+  "row_key": [
+   "B004WQHS7G",
+   "AF5MWPPPAG24YBKO54GUXKT2LGWQ",
+   "B004WQHS7G",
+   "1618360697910"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 171,
+  "query_id": 1,
+  "row_key": [
+   "B001UGNVZ4"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 172,
+  "query_id": 35,
+  "row_key": [
+   "B002W9YCEW",
+   "AHUNFAI4UZWPHJRMKOBODLXVCV5A",
+   "B002W9YCEW",
+   "1567780906406"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 173,
+  "query_id": 17,
+  "row_key": [
+   "B0B3XPMK2X"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 174,
+  "query_id": 32,
+  "row_key": [
+   "B00251GHLI",
+   "AHO42OFQZNUYGAYQPGGAVJE2OWWA",
+   "B00251GHLI",
+   "1473447825000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 175,
+  "query_id": 49,
+  "row_key": [
+   "B003W0QHA2",
+   "AHD6SFNKXFOYWODDMOPAT7VWDYFA",
+   "B003W0QHA2",
+   "1377219987000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 176,
+  "query_id": 39,
+  "row_key": [
+   "B08JCR33PF"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 177,
+  "query_id": 30,
+  "row_key": [
+   "B073HMW35R",
+   "AFS2CATHZVTQL2FIBSS5B2CU24AQ",
+   "B073HMW35R",
+   "1562599865010"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 178,
+  "query_id": 45,
+  "row_key": [
+   "B000T2A0KO"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 179,
+  "query_id": 10,
+  "row_key": [
+   "B0B9GK1QLM"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 180,
+  "query_id": 16,
+  "row_key": [
+   "B08D91DZ72"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 181,
+  "query_id": 26,
+  "row_key": [
+   "B00A00O4ES",
+   "AH5KZCDCR5UIRYP6GJAMEYSUXTGA",
+   "B00A00O4ES",
+   "1469722634000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 182,
+  "query_id": 22,
+  "row_key": [
+   "B0828LLJCY",
+   "AHOGVB62MERYUTC5E2XXNZ66DVWA",
+   "B0828LLJCY",
+   "1617225145913"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 183,
+  "query_id": 21,
+  "row_key": [
+   "B001B9I1Q4",
+   "AGIH2RVJSJABW3MCW5W7VNGN5JGQ",
+   "B001B9I1Q4",
+   "1663555402740"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 184,
+  "query_id": 36,
+  "row_key": [
+   "B002NHH6NM"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 185,
+  "query_id": 22,
+  "row_key": [
+   "B07GBHBQQF",
+   "AHRNXWUSC2XQDCPXJZHD7ZWMIXXQ",
+   "B07GBHBQQF",
+   "1562932324379"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 186,
+  "query_id": 21,
+  "row_key": [
+   "B07FFB647Q",
+   "AG6T4ZEKGKOF2P3ZPRFQGEPVD4EQ",
+   "B07FFB647Q",
+   "1558148549243"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 187,
+  "query_id": 15,
+  "row_key": [
+   "B008B0FJ70"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 188,
+  "query_id": 37,
+  "row_key": [
+   "B001683XKE"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 189,
+  "query_id": 23,
+  "row_key": [
+   "B000S5W6ZO",
+   "AFLSBDSS4OSJ2CTKYJWCNUWUDXCA",
+   "B000S5W6ZO",
+   "1319055181000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 190,
+  "query_id": 46,
+  "row_key": [
+   "B08WWVSXM4"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 191,
+  "query_id": 45,
+  "row_key": [
+   "B01HZMNKDO"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 192,
+  "query_id": 32,
+  "row_key": [
+   "B009GZUPFA",
+   "AEZWMHTTYTH3CNVWQDEEDBTULLWA",
+   "B009GZUPFA",
+   "1390822741000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 193,
+  "query_id": 20,
+  "row_key": [
+   "B00BBQCNDO",
+   "AGW32JCWOWJA7A72OGWKIGHPRKFA",
+   "B00BBQCNDO",
+   "1477939411000"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 194,
+  "query_id": 38,
+  "row_key": [
+   "B015AQS61S"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 195,
+  "query_id": 16,
+  "row_key": [
+   "B0170BUH2M"
+  ],
+  "local": false,
+  "gpt": false,
+  "kind": "control"
+ },
+ {
+  "item_id": 196,
+  "query_id": 22,
+  "row_key": [
+   "B06XD39K55",
+   "AG72OVFERW2GEONAOSKNK7VUKUDA",
+   "B06XD39K55",
+   "1550304716314"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 197,
+  "query_id": 6,
+  "row_key": [
+   "B0006MZOK8",
+   "AF3JF4VSZZORB7TUDMZJZ4IKAEHA",
+   "B0006MZOK8",
+   "1639280815183"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 198,
+  "query_id": 24,
+  "row_key": [
+   "B0042RTM06",
+   "AE6HVX33GTBGKXMAZFQPZI5PJN2Q",
+   "B0042RTM06",
+   "1493732864000"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 199,
+  "query_id": 0,
+  "row_key": [
+   "B013TBT4AI"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 200,
+  "query_id": 24,
+  "row_key": [
+   "B00MC9MG7W",
+   "AEOHFV3IAXFKDYBJ5LQFYTVMMEPA",
+   "B00MC9MG7W",
+   "1611727042318"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 201,
+  "query_id": 17,
+  "row_key": [
+   "B07SH3Z5VT"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 202,
+  "query_id": 8,
+  "row_key": [
+   "B007G6M8GA"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 203,
+  "query_id": 38,
+  "row_key": [
+   "B001PTB068"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 204,
+  "query_id": 14,
+  "row_key": [
+   "B0034EJNS4"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 205,
+  "query_id": 9,
+  "row_key": [
+   "B072J6T5DQ"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 206,
+  "query_id": 32,
+  "row_key": [
+   "B07H6YYBH5",
+   "AEJ2LH2BJ5X5DZT2HQUBNFCOGEWQ",
+   "B07H6YYBH5",
+   "1596475931238"
+  ],
+  "local": false,
+  "gpt": true,
+  "kind": "disagree"
+ },
+ {
+  "item_id": 207,
+  "query_id": 50,
+  "row_key": [
+   "B007TSYNG8"
+  ],
+  "local": true,
+  "gpt": false,
+  "kind": "disagree"
+ }
+]

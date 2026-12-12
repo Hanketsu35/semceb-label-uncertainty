@@ -1,0 +1,34 @@
+{
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='The reviewer mentions a quantity they received that differs from the quantity advertised in the product listing (either more or fewer). Review: {review_text:right}. Title: {product_title:left}. Product features: {features_json:left} ||full-context'": {
+    "cardinality": 2101,
+    "selectivity": 0.02186264308012487
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='I want to find products where a verified-purchase review with the highest rating praises or recommends the product. Product: {product_title:left}. {description_json:left}. Review: {review_title:right}. {review_text:right}. Rating: {rating:right}. Verified purchase: {verified_purchase:right}. ||full-context'": {
+    "cardinality": 72603,
+    "selectivity": 0.7554942767950052
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='Find products where a review mentions that the product subtitle is misleading. Product subtitle: {subtitle:left}. Review title: {review_title:right}. Review text: {review_text:right}. ||full-context'": {
+    "cardinality": 1900,
+    "selectivity": 0.019771071800208116
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='I want to buy a product where a review highlights that buying it together with another product is the best option. Product: {product_title:left}. {description_json:left}. Review: {review_title:right}. {review_text:right}. ||full-context'": {
+    "cardinality": 126,
+    "selectivity": 0.0013111342351716962
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='The review says the reviewer tried a use case advertised by the listing, but the result was disappointing and gives a specific reason. Features: {features_json:left}. Description: {description_json:left}. Details: {details_json:left}. Review: {review_text:right} ||full-context'": {
+    "cardinality": 9426,
+    "selectivity": 0.09808532778355879
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='The review says the product quality is good, but the instructions or listing are hard to understand for actual use. Features: {features_json:left}. Description: {description_json:left}. Details: {details_json:left}. Review: {review_text:right} ||full-context'": {
+    "cardinality": 478,
+    "selectivity": 0.004973985431841832
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='The review mentions a feature, behavior, or limitation that is not described in the listing. Features: {features_json:left}. Description: {description_json:left}. Details: {details_json:left}. Review: {review_text:right} ||full-context'": {
+    "cardinality": 55472,
+    "selectivity": 0.5772320499479708
+  },
+  "model_name='hosted_vllm/qwen3-vl-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='join' | datasets='p:amazon-reviews/products_filtered_with_embeddings, r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='100' | query='The review recommends the product as a good gift for family or friends, and that recommendation is supported by a listed feature, detail, component, or use case. Features: {features_json:left}. Description: {description_json:left}. Details: {details_json:left}. Review: {review_text:right} ||full-context'": {
+    "cardinality": 5306,
+    "selectivity": 0.05521331945889698
+  }
+}

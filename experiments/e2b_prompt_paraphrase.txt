@@ -1,0 +1,4 @@
+You are given a statement together with some context.
+Decide whether the statement holds for this context.
+Reply in exactly this format:
+Answer: <True or False>

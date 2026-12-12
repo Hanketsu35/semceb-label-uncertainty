@@ -1,0 +1,250 @@
+{
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='I am looking for tools or materials for handmade paper crafts, especially card making, scrapbooking, die cutting, embossing, stenciling, or decorative paper projects. Does the following product description match my requirements? The product description is: {description_json}'": {
+    "cardinality": 517,
+    "selectivity": 0.517
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='Products that are explicitly not for kids based on their product description: {description_json}'": {
+    "cardinality": 992,
+    "selectivity": 0.992
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product properties do not mention the product's dimensions: {details_json}'": {
+    "cardinality": 270,
+    "selectivity": 0.27
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The image {main_image_local} clearly depicts blue wool.'": {
+    "cardinality": 47,
+    "selectivity": 0.047
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The image {main_image_local} does not clearly depict an item that can be sold in a web shop.'": {
+    "cardinality": 975,
+    "selectivity": 0.975
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The following text contains at least one emoji character: {features_json}'": {
+    "cardinality": 109,
+    "selectivity": 0.109
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The product review mentions a problem with shipping. The product review is: {review_text}'": {
+    "cardinality": 291,
+    "selectivity": 0.02815674891146589
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product description does not say who the product is intended for: {description_json}'": {
+    "cardinality": 98,
+    "selectivity": 0.098
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The features do not mention whether refills are included: {features_json}'": {
+    "cardinality": 584,
+    "selectivity": 0.584
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The package weight is less than one pound: {features_json}'": {
+    "cardinality": 180,
+    "selectivity": 0.18
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product is ranked within the top 500 best sellers in its category: {details_json}'": {
+    "cardinality": 726,
+    "selectivity": 0.726
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The details describe a heavy product weighing more than ten pounds: {details_json}'": {
+    "cardinality": 24,
+    "selectivity": 0.024
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The details do not mention a newer version of the product: {details_json}'": {
+    "cardinality": 977,
+    "selectivity": 0.977
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The dimensions describe a thin item less than one inch thick: {details_json}'": {
+    "cardinality": 816,
+    "selectivity": 0.816
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product offers more than a dozen colors to choose from: {description_json}'": {
+    "cardinality": 248,
+    "selectivity": 0.248
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The description uses shimmering color language: {description_json}'": {
+    "cardinality": 127,
+    "selectivity": 0.127
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The description gives a method to further improve the product's effect or usage: {description_json}'": {
+    "cardinality": 810,
+    "selectivity": 0.81
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The included components list more than ten separate items: {details_json}'": {
+    "cardinality": 250,
+    "selectivity": 0.25
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that shipping took more than a week: {review_text}'": {
+    "cardinality": 56,
+    "selectivity": 0.005418480890179003
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that shipping took more than two weeks: {review_text}'": {
+    "cardinality": 50,
+    "selectivity": 0.004837929366231253
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions the product never arrived: {review_title} - {review_text}'": {
+    "cardinality": 38,
+    "selectivity": 0.003676826318335752
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions a problem with the product, but that the product was swiftly replaced by the company: {review_title} - {review_text}'": {
+    "cardinality": 128,
+    "selectivity": 0.012385099177552008
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that a product with the wrong color was delivered: {review_title} - {review_text}'": {
+    "cardinality": 296,
+    "selectivity": 0.028640541848089018
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that a the wrong quantity of the product was delivered: {review_title} - {review_text}'": {
+    "cardinality": 475,
+    "selectivity": 0.045960328979196906
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that a broken product was delivered: {review_title} - {review_text}'": {
+    "cardinality": 766,
+    "selectivity": 0.0741170778906628
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that the person bought this product as an upgrade from a previous product, and was satisfied with the improvement: {review_title} - {review_text}'": {
+    "cardinality": 513,
+    "selectivity": 0.049637155297532654
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review mentions that the person bought this product as an upgrade from a previous product, and was not satisfied with the upgrade: {review_title} - {review_text}'": {
+    "cardinality": 197,
+    "selectivity": 0.019061441702951137
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The advertised product is essentially a sticker set with dinoaurs: {product_title} - {description_json}, {details_json}, {features_json}, {main_image_local}'": {
+    "cardinality": 3,
+    "selectivity": 0.003
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The advertised product is some type of glue that can be used for wood: {product_title} - {description_json}, {details_json}, {features_json}'": {
+    "cardinality": 17,
+    "selectivity": 0.017
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The advertised product is a book about arts and crafts: {product_title} - {description_json}, {details_json}, {features_json}'": {
+    "cardinality": 12,
+    "selectivity": 0.012
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review praises the product quality overall, but says it is not suitable for the reviewer's particular situation. Review: {review_text}'": {
+    "cardinality": 6583,
+    "selectivity": 0.6369617803580068
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review says the product is good or useful, but its price is too high compared with the value received. Review: {review_text}'": {
+    "cardinality": 3844,
+    "selectivity": 0.3719400096758587
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review says this product is good, but explicitly names or describes a better alternative. Review: {review_text}'": {
+    "cardinality": 1922,
+    "selectivity": 0.18597000483792936
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review is from a verified purchase and clearly says not to recommend the product. Verified purchase: {verified_purchase}. Review: {review_text}'": {
+    "cardinality": 2150,
+    "selectivity": 0.2080309627479439
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review title contradicts the main sentiment or claim in the review text. Review title: {review_title}. Review text: {review_text}'": {
+    "cardinality": 8088,
+    "selectivity": 0.7825834542815675
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='r:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review says the product is used as an auxiliary item for the user's own personal belonging or setup. Review text: {review_text}'": {
+    "cardinality": 6567,
+    "selectivity": 0.6354136429608128
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='p:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product details suggest this is an early-2000s product, first published or made available before 2010. Details: {details_json}'": {
+    "cardinality": 998,
+    "selectivity": 0.998
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='p:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product details say the manufacturer and brand are the same name. Details: {details_json}'": {
+    "cardinality": 999,
+    "selectivity": 0.999
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='p:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product description says it fixes a real-world use-case limitation and gives a concrete use case. Description: {description_json}'": {
+    "cardinality": 878,
+    "selectivity": 0.878
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='p:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product description energetically encourages the user to buy it or try it, using an enthusiastic promotional tone. Description: {description_json}'": {
+    "cardinality": 805,
+    "selectivity": 0.805
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='p:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product description does not clearly say who the product is intended for. Description: {description_json}'": {
+    "cardinality": 208,
+    "selectivity": 0.208
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='p:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product details do not provide a clear warranty duration or coverage period. Details: {details_json}'": {
+    "cardinality": 997,
+    "selectivity": 0.997
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product can be used for repairing clothes: Title: '{product_title}'. Features: '{features_json}'. Description: '{description_json}'. Details: '{details_json}'. Image: {main_image_local}'": {
+    "cardinality": 216,
+    "selectivity": 0.216
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The image {main_image_local} clearly depicts more than five items.'": {
+    "cardinality": 991,
+    "selectivity": 0.991
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product title asserts a specific quantity (e.g., a number of pieces, items, or units), but the product details do not confirm or are inconsistent with that quantity. Title: {product_title}. Details: {details_json}'": {
+    "cardinality": 975,
+    "selectivity": 0.975
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='Based on all available product information, the product is suitable for use by children under 10. Title: {product_title}. Features: {features_json}. Description: {description_json}. Details: {details_json}'": {
+    "cardinality": 137,
+    "selectivity": 0.137
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product listing mentions a specific piece count or item count greater than 50, either in the title or features. Title: {product_title}. Features: {features_json}'": {
+    "cardinality": 427,
+    "selectivity": 0.427
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review references a specific occasion, season, or holiday as the context for purchasing or using the product (e.g., Christmas, a birthday, a craft fair). Review: {review_text}'": {
+    "cardinality": 403,
+    "selectivity": 0.0389937106918239
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review describes a product that started out well but degraded over time: {review_text}'": {
+    "cardinality": 2905,
+    "selectivity": 0.2810836961780358
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/reviews_filtered_with_embeddings:amazon-reviews/reviews_filtered_with_embeddings' | scale_factor='1000' | query='The review contains extensive descriptions about both positive and negative aspects of the product: {review_text}'": {
+    "cardinality": 2425,
+    "selectivity": 0.23463957426221577
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product can be applied along the raw cut edges of a fabric piece immediately after cutting, in order to stop the threads from fraying or unraveling during handling, while remaining flexible enough that the treated edge can still be sewn through cleanly with a needle and thread, and without leaving a visible stain or color change on the fabric surface that would show in the finished piece. Title: {product_title}. Features: {features_json}. Description: {description_json}. Details: {details_json}'": {
+    "cardinality": 797,
+    "selectivity": 0.797
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product is shown stored or placed inside another container (a box, a tin, a jar, or a bag, etc.) in the main product image. Image: {main_image_local}'": {
+    "cardinality": 252,
+    "selectivity": 0.252
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product is shown being actively held or gripped by a human hand in the main product image. Image: {main_image_local}'": {
+    "cardinality": 389,
+    "selectivity": 0.389
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The product image {main_image_local} shows multiple items arranged in a circle.'": {
+    "cardinality": 291,
+    "selectivity": 0.291
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The image {main_image_local} does not match the product title or the product description. The product title is '{product_title}' and the description is: {description_json}'": {
+    "cardinality": 392,
+    "selectivity": 0.392
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='I am looking for new miniature paint. The colors should contain a wide variety of natural colors because I want to paint little bird statues. Make sure the paint is specifically for minatures and is from a high-quality brand. Does the following product match my requirements? {product_title} - {description_json}, {details_json}, {features_json}, {main_image_local}'": {
+    "cardinality": 142,
+    "selectivity": 0.142
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='I am looking for a filling primer with light gray color. If possible, the filler should be sufficiently thick to cover up layers visible from a 3D printer. Does the following product match my requirements? {product_title} - {description_json}, {details_json}, {features_json}'": {
+    "cardinality": 30,
+    "selectivity": 0.03
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='I am looking for some spray paint that I can use to color dinosaur fossil replicas out of plastic such that they look like from a museum. Does the following product match my requirements? {product_title} - {description_json}, {details_json}, {features_json}'": {
+    "cardinality": 73,
+    "selectivity": 0.073
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='Is the following product some supplementary material for a 3D printer? {product_title} - {description_json}, {details_json}, {features_json}'": {
+    "cardinality": 4,
+    "selectivity": 0.004
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='I am looking for a macrame beginner kit that comes with instructions. Does the following product match my needs? {product_title} - {description_json}, {details_json}, {features_json}, {main_image_local}'": {
+    "cardinality": 15,
+    "selectivity": 0.015
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='I am looking for fake moss in the color red. Does the following product match my needs? {product_title} - {description_json}, {details_json}, {features_json}, {main_image_local}'": {
+    "cardinality": 54,
+    "selectivity": 0.054
+  },
+  "model_name='hosted_vllm/gemma3-4b' | system_prompt='The user will provide a claim and some relevant context.\nYour job is to determine whether the claim is true for the given context.\nUse the following format to provide your answer:\nAnswer: <Your answer here. The answer should be either True or False>' | query_type='filter' | datasets='amazon-reviews/products_filtered_with_embeddings:amazon-reviews/products_filtered_with_embeddings' | scale_factor='1000' | query='The following product is a paint-by-numbers painting that shows the Eiffel Tower: {product_title} - {description_json}, {details_json}, {features_json}, {main_image_local}'": {
+    "cardinality": 3,
+    "selectivity": 0.003
+  }
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "base": 1,
+  "pos": 1001,
+  "kind": "contrary",
+  "model": "4B",
+  "neg": 303,
+  "pos_n": 79,
+  "both_true": 2,
+  "both_false": 620
+ },
+ {
+  "base": 1,
+  "pos": 1001,
+  "kind": "contrary",
+  "model": "8B",
+  "neg": 398,
+  "pos_n": 61,
+  "both_true": 1,
+  "both_false": 542
+ },
+ {
+  "base": 2,
+  "pos": 1002,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 24,
+  "pos_n": 973,
+  "both_true": 0,
+  "both_false": 3
+ },
+ {
+  "base": 2,
+  "pos": 1002,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 34,
+  "pos_n": 973,
+  "both_true": 7,
+  "both_false": 0
+ },
+ {
+  "base": 4,
+  "pos": 1004,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 5,
+  "pos_n": 996,
+  "both_true": 1,
+  "both_false": 0
+ },
+ {
+  "base": 4,
+  "pos": 1004,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 20,
+  "pos_n": 997,
+  "both_true": 17,
+  "both_false": 0
+ },
+ {
+  "base": 7,
+  "pos": 1007,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 138,
+  "pos_n": 346,
+  "both_true": 0,
+  "both_false": 516
+ },
+ {
+  "base": 7,
+  "pos": 1007,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 636,
+  "pos_n": 587,
+  "both_true": 232,
+  "both_false": 9
+ },
+ {
+  "base": 8,
+  "pos": 1008,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 809,
+  "pos_n": 7,
+  "both_true": 0,
+  "both_false": 184
+ },
+ {
+  "base": 8,
+  "pos": 1008,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 989,
+  "pos_n": 10,
+  "both_true": 5,
+  "both_false": 6
+ },
+ {
+  "base": 40,
+  "pos": 1040,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 266,
+  "pos_n": 312,
+  "both_true": 0,
+  "both_false": 422
+ },
+ {
+  "base": 40,
+  "pos": 1040,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 619,
+  "pos_n": 317,
+  "both_true": 24,
+  "both_false": 88
+ },
+ {
+  "base": 41,
+  "pos": 1041,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 992,
+  "pos_n": 6,
+  "both_true": 0,
+  "both_false": 2
+ },
+ {
+  "base": 41,
+  "pos": 1041,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 994,
+  "pos_n": 6,
+  "both_true": 0,
+  "both_false": 0
+ },
+ {
+  "base": 54,
+  "pos": 1054,
+  "kind": "complement",
+  "model": "4B",
+  "neg": 16,
+  "pos_n": 971,
+  "both_true": 7,
+  "both_false": 20
+ },
+ {
+  "base": 54,
+  "pos": 1054,
+  "kind": "complement",
+  "model": "8B",
+  "neg": 37,
+  "pos_n": 993,
+  "both_true": 30,
+  "both_false": 0
+ }
+]
