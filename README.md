@@ -50,6 +50,7 @@ SF100 joins (Qwen3-VL-4B):
 | `join_s{0,1,2}` | 20 product×product joins (s0) and the 8 multi-column ones under hash seeds 1 and 2 |
 | `join_full` | the 8 multi-column product×product joins with all referenced columns shown |
 | `joinpr_s0`, `joinpr_full` | 18 product×review joins, and the 8 multi-column ones with all columns shown |
+| `joinrr_s0`, `joinrr_full` | 2 review×review joins (q91, q93), and q93 with all columns shown |
 
 ## Human labels (`human_labels/annotations.csv`)
 
@@ -71,6 +72,6 @@ Scripts were run on the original machine; absolute paths were replaced by `/path
 1. Install SemCEB and download its data; apply the patch in `patches/`.
 2. Start a model with a script from `serving/` (vLLM 0.35, CUDA 13).
 3. Filter ground truth: `scripts/gt_only.py`; variants: `scripts/run_variants.py`; joins: `scripts/gt_join.py`. The job scripts in `experiments/` show the exact invocations and environment variables.
-4. Analysis: `rowlevel_agreement.py`, `consensus.py`, `cross_score.py`, `e3b_verifiable.py`, `e4_stats.py`, `e5_analyze.py`, `e6_ordering.py`, `e7_robust.py`, `join_analyze*.py`, `join_logic.py`, `human_eval*.py`; figures: `make_figures.py`.
+4. Analysis: `rowlevel_agreement.py`, `consensus.py`, `cross_score.py`, `e3b_verifiable.py`, `e4_stats.py`, `e5_analyze.py`, `e6_ordering.py`, `e7_robust.py`, `join_analyze*.py`, `join_rr_analyze.py`, `join_logic.py`, `human_eval*.py`; figures: `make_figures.py`.
 
 One labelling of the 62 SF1000 filter queries takes about two hours with Qwen3-VL-4B.

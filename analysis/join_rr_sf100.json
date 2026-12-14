@@ -1,0 +1,33 @@
+{
+ "truth_q93": 4,
+ "truth_q93_incl_self": 295,
+ "runs": {
+  "s0_q91": {
+   "n": 277522,
+   "gpt": 70939,
+   "same_user": 273,
+   "self_pairs": 271,
+   "nonself": 275912,
+   "one_directional": 148506,
+   "one_dir_share": 0.5382368291339268
+  },
+  "s0_q93": {
+   "n": 10228,
+   "gpt": 11580,
+   "same_user": 16,
+   "self_pairs": 16,
+   "tp": 0,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "full_q93": {
+   "n": 165,
+   "gpt": 11580,
+   "same_user": 13,
+   "self_pairs": 12,
+   "tp": 1,
+   "precision": 0.006060606060606061,
+   "recall": 0.25
+  }
+ }
+}
